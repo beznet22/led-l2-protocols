@@ -15,6 +15,18 @@ rm -f "$ROOT/dist/led-wall-release.zip"  # keep cached MinGit.zip in dist/
 mkdir -p "$STAGE/obs/tools" "$STAGE/obs/test_media" "$ROOT/dist"
 
 cp install.cmd led-wall-setup VERSION "$STAGE/"
+
+# Compile the EDID generator to a standalone exe so fresh laptops need no Bun.
+BUN_BIN=""
+command -v bun >/dev/null 2>&1 && BUN_BIN="bun"
+[[ -z "$BUN_BIN" && -x "$HOME/.bun/bin/bun.exe" ]] && BUN_BIN="$HOME/.bun/bin/bun.exe"
+if [[ -n "$BUN_BIN" ]]; then
+  mkdir -p "$STAGE/tools"
+  echo "Compiling edid-override.exe..."
+  "$BUN_BIN" build --compile obs/tools/edid_override.ts --outfile "$STAGE/tools/edid-override.exe"
+else
+  echo "WARN: bun not found - release zip will NOT contain edid-override.exe (EDID step then needs Bun on the laptop)" >&2
+fi
 echo "$VERSION" > "$STAGE/VERSION"
 cp obs/profile_LED_Wall_2304x512_basic.ini "$STAGE/obs/"
 cp obs/LED_18x2_2304x512_RGB_v3_fixed.json "$STAGE/obs/"

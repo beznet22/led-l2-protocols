@@ -86,10 +86,19 @@ $tmpBin = Join-Path $env:TEMP "led_edid_orig.bin"
 [IO.File]::WriteAllBytes($tmpBin, [byte[]]$edid)
 
 $generator = Join-Path $PSScriptRoot "edid_override.ts"
-if (-not (Test-Path $generator)) { throw "Generator not found: $generator" }
+$compiled = @(
+    (Join-Path $PSScriptRoot "..\..\tools\edid-override.exe"),
+    (Join-Path $env:LOCALAPPDATA "LEDWall\tools\edid-override.exe")
+) | Where-Object { Test-Path $_ } | Select-Object -First 1
 $overrideRegPath = $instanceKey.Name + "\Device Parameters\EDID_OVERRIDE"   # HKEY_LOCAL_MACHINE\...
 $tmpReg = Join-Path $env:TEMP "led_edid_override.reg"
-& (Find-Bun) run $generator emit-reg $tmpBin $overrideRegPath $Timings | Set-Content -Path $tmpReg -Encoding ASCII
+if ($compiled) {
+    Write-Host "Using compiled EDID generator: $compiled"
+    & $compiled emit-reg $tmpBin $overrideRegPath $Timings | Set-Content -Path $tmpReg -Encoding ASCII
+} else {
+    if (-not (Test-Path $generator)) { throw "Generator not found: $generator (and no compiled edid-override.exe)" }
+    & (Find-Bun) run $generator emit-reg $tmpBin $overrideRegPath $Timings | Set-Content -Path $tmpReg -Encoding ASCII
+}
 if ($LASTEXITCODE -ne 0) { throw "Generator failed" }
 Write-Host "Generated override -> $tmpReg"
 

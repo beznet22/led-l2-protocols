@@ -271,6 +271,8 @@ install_profile_collection() {
 }
 
 ensure_bun() {
+  # Bundled compiled generator (release zip) needs no Bun runtime at all.
+  [[ -f "$ROOT/tools/edid-override.exe" || -f "$PAYLOAD/tools/edid-override.exe" ]] && return 0
   command -v bun >/dev/null 2>&1 && return 0
   [[ -x "$USERPROFILE_POSIX/.bun/bin/bun.exe" ]] && return 0
   [[ -f "$ROOT/tools/bun.exe" || -f "$PAYLOAD/tools/bun.exe" ]] && return 0
