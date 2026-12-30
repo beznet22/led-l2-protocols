@@ -284,8 +284,8 @@ ensure_bun() {
     || curl -L --fail -o "$zip" \
       "https://github.com/oven-sh/bun/releases/latest/download/bun-windows-x64.zip" \
     || { say "Bun download failed (no internet?). EDID step skipped."; return 1; }
-  if command -v tar.exe >/dev/null 2>&1; then
-    tar.exe -xf "$(wpath "$zip")" -C "$(wpath "$PAYLOAD/tools")"
+  if [[ -x "/c/Windows/System32/tar.exe" ]]; then # bsdtar reads zip; Git Bash's GNU tar.exe does not
+    /c/Windows/System32/tar.exe -xf "$(wpath "$zip")" -C "$(wpath "$PAYLOAD/tools")"
   elif command -v unzip >/dev/null 2>&1; then
     unzip -o -q "$zip" -d "$PAYLOAD/tools"
   else
@@ -443,8 +443,8 @@ update_flow() {
     || curl -L --fail -o "$zip" \
       "https://github.com/$LED_REPO/releases/download/$tag/led-wall-release.zip" \
     || die "Release zip download failed."
-  if command -v tar.exe >/dev/null 2>&1; then # bsdtar reads zip; GNU tar in Git Bash does not
-    tar.exe -xf "$(wpath "$zip")" -C "$(wpath "$stage")" || die "Release zip extraction failed."
+  if [[ -x "/c/Windows/System32/tar.exe" ]]; then # bsdtar reads zip; Git Bash's GNU tar does not
+    /c/Windows/System32/tar.exe -xf "$(wpath "$zip")" -C "$(wpath "$stage")" || die "Release zip extraction failed."
   elif command -v unzip >/dev/null 2>&1; then
     unzip -o -q "$zip" -d "$stage" || die "Release zip extraction failed."
   else

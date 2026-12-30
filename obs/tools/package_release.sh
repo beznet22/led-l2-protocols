@@ -10,7 +10,8 @@ VERSION="${1:-$(tr -d ' \r\n' < VERSION)}"
 if [[ "${1:-}" == --no-mingit || "${2:-}" == --no-mingit ]]; then SKIP_MINGIT=1; else SKIP_MINGIT=0; fi
 
 STAGE="$ROOT/release-staging/led-wall-release"
-rm -rf "$ROOT/release-staging" "$ROOT/dist"
+rm -rf "$ROOT/release-staging"
+rm -f "$ROOT/dist/led-wall-release.zip"  # keep cached MinGit.zip in dist/
 mkdir -p "$STAGE/obs/tools" "$STAGE/obs/test_media" "$ROOT/dist"
 
 cp install.cmd led-wall-setup VERSION "$STAGE/"
@@ -33,9 +34,9 @@ if [[ $SKIP_MINGIT -eq 0 ]]; then
     curl -L --fail -o "$ROOT/dist/MinGit.zip" "$url"
   fi
   mkdir -p "$STAGE/mingit"
-  # bsdtar (tar.exe) reads zip archives; Git Bash's GNU tar does not.
-  if command -v tar.exe >/dev/null 2>&1; then
-    tar.exe -xf "$(cygpath -w "$ROOT/dist/MinGit.zip")" -C "$(cygpath -w "$STAGE/mingit")"
+  # bsdtar at System32 reads zip archives; Git Bash's own GNU tar.exe does not.
+  if [[ -x "/c/Windows/System32/tar.exe" ]]; then
+    /c/Windows/System32/tar.exe -xf "$(cygpath -w "$ROOT/dist/MinGit.zip")" -C "$(cygpath -w "$STAGE/mingit")"
   elif command -v unzip >/dev/null 2>&1; then
     unzip -o -q "$ROOT/dist/MinGit.zip" -d "$STAGE/mingit"
   else
