@@ -22,8 +22,8 @@ BUN_BIN=""
 command -v bun >/dev/null 2>&1 && BUN_BIN="bun"
 [[ -z "$BUN_BIN" && -x "$HOME/.bun/bin/bun.exe" ]] && BUN_BIN="$HOME/.bun/bin/bun.exe"
 if [[ -n "$BUN_BIN" ]]; then
-  echo "Compiling led-wall-setup.exe..."
-  "$BUN_BIN" build --compile setup/main.ts --outfile "$STAGE/led-wall-setup.exe"
+  echo "Compiling led-wall-setup.exe (AOT + trim)..."
+  "$BUN_BIN" compile --trim setup/main.ts --outfile "$STAGE/led-wall-setup.exe"
 else
   echo "ERROR: bun not found - cannot compile led-wall-setup.exe" >&2; exit 1
 fi
