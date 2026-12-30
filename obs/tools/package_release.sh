@@ -11,7 +11,7 @@ if [[ "${1:-}" == --no-mingit || "${2:-}" == --no-mingit ]]; then SKIP_MINGIT=1;
 
 STAGE="$ROOT/release-staging/led-wall-release"
 rm -rf "$ROOT/release-staging"
-rm -f "$ROOT/dist/led-wall-release.zip"  # keep cached PortableGit.7z in dist/
+rm -f "$ROOT/dist/led-wall-release.zip"  # keep cached PortableGit.7z.exe in dist/
 mkdir -p "$STAGE/obs/tools" "$STAGE/obs/test_media" "$ROOT/dist"
 
 cp install.cmd led-wall-setup VERSION "$STAGE/"
@@ -39,20 +39,20 @@ done
 if [[ $SKIP_MINGIT -eq 0 ]]; then
   # PortableGit (full distribution incl. bin\bash.exe). MinGit has NO bash.
   # Distributed as .7z; System32 bsdtar can read 7z.
-  if [[ ! -f "$ROOT/dist/PortableGit.7z" ]]; then
+  if [[ ! -f "$ROOT/dist/PortableGit.7z.exe" ]]; then
     echo "Resolving latest PortableGit release..."
     api="$(curl -fsSL https://api.github.com/repos/git-for-windows/git/releases/latest)"
-    url="$(printf '%s' "$api" | tr ',' '\n' | sed -n 's/.*"browser_download_url": *"\([^"]*PortableGit[^"]*64-bit\.7z\)".*/\1/p' | head -1)"
+    url="$(printf '%s' "$api" | tr ',' '\n' | sed -n 's/.*"browser_download_url": *"\([^"]*PortableGit[^"]*64-bit\.7z\.exe\)".*/\1/p' | head -1)"
     [[ -n "$url" ]] || { echo "Could not resolve PortableGit URL; rebuild with --no-mingit" >&2; exit 1; }
     echo "Downloading $url"
-    curl -L --fail -o "$ROOT/dist/PortableGit.7z" "$url"
+    curl -L --fail -o "$ROOT/dist/PortableGit.7z.exe" "$url"
   fi
   mkdir -p "$STAGE/portablegit"
-  # bsdtar at System32 reads zip AND 7z; Git Bash's own GNU tar.exe does not.
+  # bsdtar at System32 reads zip AND 7z (incl. the .7z.exe SFX); Git Bash's GNU tar does not.
   if [[ -x "/c/Windows/System32/tar.exe" ]]; then
-    /c/Windows/System32/tar.exe -xf "$(cygpath -w "$ROOT/dist/PortableGit.7z")" -C "$(cygpath -w "$STAGE/portablegit")"
+    /c/Windows/System32/tar.exe -xf "$(cygpath -w "$ROOT/dist/PortableGit.7z.exe")" -C "$(cygpath -w "$STAGE/portablegit")"
   elif command -v 7z >/dev/null 2>&1; then
-    7z x -y -o"$STAGE/portablegit" "$ROOT/dist/PortableGit.7z"
+    7z x -y -o"$STAGE/portablegit" "$ROOT/dist/PortableGit.7z.exe"
   else
     echo "Need System32 tar.exe or 7z to extract PortableGit.7z" >&2; exit 1
   fi
