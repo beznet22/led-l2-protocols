@@ -1,0 +1,47 @@
+name: Release
+
+# Push a tag like v1.0.0 (or run manually) -> builds led-wall-release.zip
+# (setup script + templates + bundled MinGit) and publishes a GitHub Release.
+# install.cmd on fresh laptops downloads exactly this asset.
+
+on:
+  push:
+    tags:
+      - "v*.*.*"
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Version to release, e.g. 1.1.0 (tag v<version> is created from VERSION)"
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Resolve version
+        id: ver
+        shell: bash
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "version=${{ inputs.version }}" >> "$GITHUB_OUTPUT"
+          else
+            echo "version=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Build release zip
+        shell: bash
+        run: bash obs/tools/package_release.sh "${{ steps.ver.outputs.version }}"
+
+      - name: Publish release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ steps.ver.outputs.version }}
+          name: LED Wall v${{ steps.ver.outputs.version }}
+          files: dist/led-wall-release.zip
+          generate_release_notes: true
