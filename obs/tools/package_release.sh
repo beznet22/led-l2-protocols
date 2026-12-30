@@ -1,8 +1,9 @@
 #!/usr/bin/env bash
 # Build dist/led-wall-release.zip for a GitHub Release:
-#   install.cmd + led-wall-setup (extensionless) + obs templates/tools/test media
-#   + PortableGit bash (downloaded unless --no-mingit) + VERSION
-# Run from Git Bash after tagging:  bash obs/tools/package_release.sh [version] [--no-mingit]
+#   install.cmd + led-wall-setup.exe (compiled TS setup app) + led-wall-setup
+#   (bash, kept as readable fallback source) + obs templates/tools/test media + VERSION
+# Run from Git Bash after tagging:  bash obs/tools/package_release.sh [version]
+# (--no-mingit accepted for compatibility; PortableGit is no longer bundled.)
 set -eu
 cd "$(dirname "$0")/../.."
 ROOT="$(pwd)"
@@ -16,16 +17,15 @@ mkdir -p "$STAGE/obs/tools" "$STAGE/obs/test_media" "$ROOT/dist"
 
 cp install.cmd led-wall-setup VERSION "$STAGE/"
 
-# Compile the EDID generator to a standalone exe so fresh laptops need no Bun.
+# Compile the TS setup app (contains the EDID generator) so fresh laptops need no Bun/bash.
 BUN_BIN=""
 command -v bun >/dev/null 2>&1 && BUN_BIN="bun"
 [[ -z "$BUN_BIN" && -x "$HOME/.bun/bin/bun.exe" ]] && BUN_BIN="$HOME/.bun/bin/bun.exe"
 if [[ -n "$BUN_BIN" ]]; then
-  mkdir -p "$STAGE/tools"
-  echo "Compiling edid-override.exe..."
-  "$BUN_BIN" build --compile obs/tools/edid_override.ts --outfile "$STAGE/tools/edid-override.exe"
+  echo "Compiling led-wall-setup.exe..."
+  "$BUN_BIN" build --compile setup/main.ts --outfile "$STAGE/led-wall-setup.exe"
 else
-  echo "WARN: bun not found - release zip will NOT contain edid-override.exe (EDID step then needs Bun on the laptop)" >&2
+  echo "ERROR: bun not found - cannot compile led-wall-setup.exe" >&2; exit 1
 fi
 echo "$VERSION" > "$STAGE/VERSION"
 cp obs/profile_LED_Wall_2304x512_basic.ini "$STAGE/obs/"
@@ -36,34 +36,6 @@ for f in obs/test_media/*.mp4 obs/test_media/*.png obs/test_media/*.jpg; do
   [[ -f "$f" ]] && cp "$f" "$STAGE/obs/test_media/" || true
 done
 
-if [[ $SKIP_MINGIT -eq 0 ]]; then
-  # PortableGit (full distribution incl. bin\bash.exe). MinGit has NO bash.
-  # Distributed as .7z; System32 bsdtar can read 7z.
-  if [[ ! -f "$ROOT/dist/PortableGit.7z.exe" ]]; then
-    echo "Resolving latest PortableGit release..."
-    api="$(curl -fsSL https://api.github.com/repos/git-for-windows/git/releases/latest)"
-    url="$(printf '%s' "$api" | tr ',' '\n' | sed -n 's/.*"browser_download_url": *"\([^"]*PortableGit[^"]*64-bit\.7z\.exe\)".*/\1/p' | head -1)"
-    [[ -n "$url" ]] || { echo "Could not resolve PortableGit URL; rebuild with --no-mingit" >&2; exit 1; }
-    echo "Downloading $url"
-    curl -L --fail -o "$ROOT/dist/PortableGit.7z.exe" "$url"
-  fi
-  mkdir -p "$STAGE/portablegit"
-  # Extract via the .7z.exe SFX itself: bsdtar lists it but fails on some LZMA streams.
-  if ! "$ROOT/dist/PortableGit.7z.exe" -o"$(cygpath -w "$STAGE/portablegit")" -y >/dev/null 2>&1; then
-    echo "SFX self-extract failed, trying bsdtar fallback..." >&2
-    if [[ -x "/c/Windows/System32/tar.exe" ]]; then
-      /c/Windows/System32/tar.exe -xf "$(cygpath -w "$ROOT/dist/PortableGit.7z.exe")" -C "$(cygpath -w "$STAGE/portablegit")" \
-        || { echo "PortableGit extraction failed" >&2; exit 1; }
-    elif command -v 7z >/dev/null 2>&1; then
-      7z x -y -o"$STAGE/portablegit" "$ROOT/dist/PortableGit.7z.exe" \
-        || { echo "PortableGit extraction failed" >&2; exit 1; }
-    else
-      echo "PortableGit extraction failed and no fallback available" >&2; exit 1
-    fi
-  fi
-  [[ -f "$STAGE/portablegit/bin/bash.exe" ]] || { echo "PortableGit layout unexpected: bin/bash.exe missing" >&2; exit 1; }
-  echo "PortableGit bundled."
-fi
 
 echo "Zipping..."
 powershell.exe -NoProfile -Command \
