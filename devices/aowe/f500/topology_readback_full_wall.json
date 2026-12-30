@@ -1,0 +1,5517 @@
+{
+  "readAt": "2026-12-29T11:55:42.746Z",
+  "usbPath": "USB@1-4.3",
+  "senders": [
+    {
+      "model": 25135,
+      "mac": "00:34:cb:4c:00:00:03:ca",
+      "maxPackageSize": 256,
+      "companyId": 63033,
+      "audioControl": 0,
+      "dviSelect": 255,
+      "hdEnable": 255,
+      "videoSelect": 0,
+      "fieldRate": 60,
+      "portCount": 2,
+      "name": "CMS130"
+    }
+  ],
+  "screens": [
+    {
+      "scalars": {
+        "UUID": "6204f57d-e1e0-4d14-8e87-26c7ffa8a191",
+        "Type": 1,
+        "VirtualMode": 0,
+        "X": 0,
+        "Y": 0,
+        "ScanBoardCols": 18,
+        "ScanBoardRows": 2
+      },
+      "cabinets": [
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 0,
+          "column": 0,
+          "row": 0,
+          "left": 0,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 1,
+          "column": 1,
+          "row": 0,
+          "left": 128,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 2,
+          "column": 2,
+          "row": 0,
+          "left": 256,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 3,
+          "column": 3,
+          "row": 0,
+          "left": 384,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 4,
+          "column": 4,
+          "row": 0,
+          "left": 512,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 5,
+          "column": 5,
+          "row": 0,
+          "left": 640,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 6,
+          "column": 6,
+          "row": 0,
+          "left": 768,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 7,
+          "column": 7,
+          "row": 0,
+          "left": 896,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 8,
+          "column": 8,
+          "row": 0,
+          "left": 1024,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 9,
+          "column": 9,
+          "row": 0,
+          "left": 1152,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 10,
+          "column": 10,
+          "row": 0,
+          "left": 1280,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 11,
+          "column": 11,
+          "row": 0,
+          "left": 1408,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 12,
+          "column": 12,
+          "row": 0,
+          "left": 1536,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 13,
+          "column": 13,
+          "row": 0,
+          "left": 1664,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 14,
+          "column": 14,
+          "row": 0,
+          "left": 1792,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 15,
+          "column": 15,
+          "row": 0,
+          "left": 1920,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 16,
+          "column": 16,
+          "row": 0,
+          "left": 2048,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 0,
+          "receivingCard": 17,
+          "column": 17,
+          "row": 0,
+          "left": 2176,
+          "top": 0,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 0,
+          "column": 0,
+          "row": 1,
+          "left": 0,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 1,
+          "column": 1,
+          "row": 1,
+          "left": 128,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 2,
+          "column": 2,
+          "row": 1,
+          "left": 256,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 3,
+          "column": 3,
+          "row": 1,
+          "left": 384,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 4,
+          "column": 4,
+          "row": 1,
+          "left": 512,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 5,
+          "column": 5,
+          "row": 1,
+          "left": 640,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 6,
+          "column": 6,
+          "row": 1,
+          "left": 768,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 7,
+          "column": 7,
+          "row": 1,
+          "left": 896,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 8,
+          "column": 8,
+          "row": 1,
+          "left": 1024,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 9,
+          "column": 9,
+          "row": 1,
+          "left": 1152,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 10,
+          "column": 10,
+          "row": 1,
+          "left": 1280,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 11,
+          "column": 11,
+          "row": 1,
+          "left": 1408,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 12,
+          "column": 12,
+          "row": 1,
+          "left": 1536,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 13,
+          "column": 13,
+          "row": 1,
+          "left": 1664,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 14,
+          "column": 14,
+          "row": 1,
+          "left": 1792,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 15,
+          "column": 15,
+          "row": 1,
+          "left": 1920,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 16,
+          "column": 16,
+          "row": 1,
+          "left": 2048,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "receivingCard": 17,
+          "column": 17,
+          "row": 1,
+          "left": 2176,
+          "top": 256,
+          "width": 128,
+          "height": 256
+        }
+      ]
+    }
+  ],
+  "diagnostics": {
+    "senders": [
+      {
+        "sender": 0,
+        "controller": {
+          "outcome": "ok",
+          "value": {
+            "modelId": 25135
+          }
+        },
+        "receivingCards": [
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 0
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 1
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 2
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.5
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 3
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 4
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.5
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 5
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 50
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 6
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.5
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 7
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.5
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 8
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.5
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 9
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.5
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 10
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 11
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 47
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.5
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 12
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 13
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 48
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 14
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 15
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 16
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 47
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.5
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 0,
+              "receivingCard": 17
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 44
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 0
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 48
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 1
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 48
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 2
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 48
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 3
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 47
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 4
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 47
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 5
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 47
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.5
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 6
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 48
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 7
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 48
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 8
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 48
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.5
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 9
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 47
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 10
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 47
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.5
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 11
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 12
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 47
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 13
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 47
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 14
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 47
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 15
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 47
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 16
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 49
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          },
+          {
+            "target": {
+              "sender": 0,
+              "port": 1,
+              "receivingCard": 17
+            },
+            "status": {
+              "outcome": "ok",
+              "value": {
+                "tempInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 44
+                },
+                "humidityInfoInScanCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "voltageInfoInScanCard": {
+                  "IsValid": 1,
+                  "Value": 4.4
+                },
+                "isConnectMonitorCard": false,
+                "tempInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "humidityInfoInMonitorCard": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "smokeWarnInfo": {
+                  "IsValid": 0,
+                  "Value": 0
+                },
+                "fanSpeedInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "valtageInfoListMonitorCard": [
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  },
+                  {
+                    "IsValid": 0,
+                    "Value": 0
+                  }
+                ],
+                "analogInputData": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ],
+                "generalStatus": 0,
+                "moduleStatusLow": [
+                  16,
+                  1,
+                  2,
+                  2,
+                  4,
+                  0,
+                  16,
+                  50,
+                  84,
+                  118,
+                  152,
+                  186,
+                  220,
+                  254,
+                  228,
+                  0
+                ],
+                "moduleStatusHigh": [
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0,
+                  0
+                ]
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "summary": {
+      "senders": 1,
+      "respondingSenders": 1,
+      "expectedCards": 36,
+      "respondingCards": 36,
+      "timeouts": 0,
+      "negativeAcks": 0,
+      "invalidResponses": 0,
+      "cardsWithNewErrors": 0,
+      "ports": [
+        {
+          "sender": 0,
+          "port": 0,
+          "expectedCards": 18,
+          "respondingCards": 18,
+          "missingCards": [],
+          "negativeAcks": [],
+          "invalidResponses": [],
+          "bitErrors": []
+        },
+        {
+          "sender": 0,
+          "port": 1,
+          "expectedCards": 18,
+          "respondingCards": 18,
+          "missingCards": [],
+          "negativeAcks": [],
+          "invalidResponses": [],
+          "bitErrors": []
+        }
+      ]
+    }
+  }
+}

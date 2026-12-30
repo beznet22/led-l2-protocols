@@ -1,0 +1,595 @@
+{
+  "startedAt": "2026-12-29T12:02:32.213Z",
+  "usbPath": "USB@1-4.3",
+  "readOnly": true,
+  "rcfgx": [
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 0
+      },
+      "file": "rcfgx\\s0p0k0.rcfgx",
+      "bytes": 13321,
+      "elapsedMs": 570,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 1
+      },
+      "file": "rcfgx\\s0p0k1.rcfgx",
+      "bytes": 14681,
+      "elapsedMs": 566,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 2
+      },
+      "file": "rcfgx\\s0p0k2.rcfgx",
+      "bytes": 13323,
+      "elapsedMs": 524,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 3
+      },
+      "file": "rcfgx\\s0p0k3.rcfgx",
+      "bytes": 14843,
+      "elapsedMs": 520,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 4
+      },
+      "file": "rcfgx\\s0p0k4.rcfgx",
+      "bytes": 13444,
+      "elapsedMs": 536,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 5
+      },
+      "file": "rcfgx\\s0p0k5.rcfgx",
+      "bytes": 13162,
+      "elapsedMs": 543,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 6
+      },
+      "file": "rcfgx\\s0p0k6.rcfgx",
+      "bytes": 12955,
+      "elapsedMs": 538,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 7
+      },
+      "file": "rcfgx\\s0p0k7.rcfgx",
+      "bytes": 12960,
+      "elapsedMs": 564,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 8
+      },
+      "file": "rcfgx\\s0p0k8.rcfgx",
+      "bytes": 13130,
+      "elapsedMs": 580,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 9
+      },
+      "file": "rcfgx\\s0p0k9.rcfgx",
+      "bytes": 12815,
+      "elapsedMs": 536,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 10
+      },
+      "file": "rcfgx\\s0p0k10.rcfgx",
+      "bytes": 12789,
+      "elapsedMs": 586,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 11
+      },
+      "file": "rcfgx\\s0p0k11.rcfgx",
+      "bytes": 12978,
+      "elapsedMs": 752,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 12
+      },
+      "file": "rcfgx\\s0p0k12.rcfgx",
+      "bytes": 13174,
+      "elapsedMs": 614,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 13
+      },
+      "file": "rcfgx\\s0p0k13.rcfgx",
+      "bytes": 12896,
+      "elapsedMs": 607,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 14
+      },
+      "file": "rcfgx\\s0p0k14.rcfgx",
+      "bytes": 12744,
+      "elapsedMs": 521,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 15
+      },
+      "file": "rcfgx\\s0p0k15.rcfgx",
+      "bytes": 13173,
+      "elapsedMs": 568,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 16
+      },
+      "file": "rcfgx\\s0p0k16.rcfgx",
+      "bytes": 13127,
+      "elapsedMs": 526,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 0,
+        "receivingCard": 17
+      },
+      "file": "rcfgx\\s0p0k17.rcfgx",
+      "bytes": 13213,
+      "elapsedMs": 542,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 0
+      },
+      "file": "rcfgx\\s0p1k0.rcfgx",
+      "bytes": 13128,
+      "elapsedMs": 534,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 1
+      },
+      "file": "rcfgx\\s0p1k1.rcfgx",
+      "bytes": 13224,
+      "elapsedMs": 531,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 2
+      },
+      "file": "rcfgx\\s0p1k2.rcfgx",
+      "bytes": 13160,
+      "elapsedMs": 559,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 3
+      },
+      "file": "rcfgx\\s0p1k3.rcfgx",
+      "bytes": 13341,
+      "elapsedMs": 579,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 4
+      },
+      "file": "rcfgx\\s0p1k4.rcfgx",
+      "bytes": 12859,
+      "elapsedMs": 541,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 5
+      },
+      "file": "rcfgx\\s0p1k5.rcfgx",
+      "bytes": 13186,
+      "elapsedMs": 539,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 6
+      },
+      "file": "rcfgx\\s0p1k6.rcfgx",
+      "bytes": 13238,
+      "elapsedMs": 539,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 7
+      },
+      "file": "rcfgx\\s0p1k7.rcfgx",
+      "bytes": 12926,
+      "elapsedMs": 532,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 8
+      },
+      "file": "rcfgx\\s0p1k8.rcfgx",
+      "bytes": 13036,
+      "elapsedMs": 517,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 9
+      },
+      "file": "rcfgx\\s0p1k9.rcfgx",
+      "bytes": 14789,
+      "elapsedMs": 522,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 10
+      },
+      "file": "rcfgx\\s0p1k10.rcfgx",
+      "bytes": 14802,
+      "elapsedMs": 545,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 11
+      },
+      "file": "rcfgx\\s0p1k11.rcfgx",
+      "bytes": 13460,
+      "elapsedMs": 512,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 12
+      },
+      "file": "rcfgx\\s0p1k12.rcfgx",
+      "bytes": 14528,
+      "elapsedMs": 531,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 13
+      },
+      "file": "rcfgx\\s0p1k13.rcfgx",
+      "bytes": 13171,
+      "elapsedMs": 630,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 14
+      },
+      "file": "rcfgx\\s0p1k14.rcfgx",
+      "bytes": 13345,
+      "elapsedMs": 527,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 15
+      },
+      "file": "rcfgx\\s0p1k15.rcfgx",
+      "bytes": 14736,
+      "elapsedMs": 579,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 16
+      },
+      "file": "rcfgx\\s0p1k16.rcfgx",
+      "bytes": 13228,
+      "elapsedMs": 538,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    },
+    {
+      "target": {
+        "sender": 0,
+        "port": 1,
+        "receivingCard": 17
+      },
+      "file": "rcfgx\\s0p1k17.rcfgx",
+      "bytes": 13022,
+      "elapsedMs": 538,
+      "observed": {
+        "Width": 128,
+        "Height": 256,
+        "DriverChipType": 350,
+        "ScanType": 16
+      }
+    }
+  ],
+  "scr": {
+    "file": "aowe_f500_screen.scr",
+    "bytes": 1182,
+    "at": "2026-12-29T12:02:32.333Z"
+  },
+  "oscfg": {
+    "file": "aowe_f500.oscfg",
+    "bytes": 485083,
+    "elapsedMs": 19222,
+    "readErrors": []
+  },
+  "finishedAt": "2026-12-29T12:03:11.572Z"
+}

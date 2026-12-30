@@ -1,0 +1,25 @@
+{
+  "name": "led-l2-protocols",
+  "module": "index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "typecheck": "bun check",
+    "test": "bun test",
+    "devices": "bun run core/stream_engine.ts --list-devices",
+    "query": "bun run core/query_pcap.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "@novastar/native": "^3.4.0",
+    "@novastar/screen": "^3.5.0",
+    "@novastar/serial": "^3.5.0",
+    "@novastar/usb": "^0.1.0",
+    "sharp": "^0.35.6"
+  }
+}

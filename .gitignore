@@ -1,0 +1,9 @@
+﻿captures/
+patterns/
+node_modules/
+*.bak
+*.reg
+led_edid_*.bin
+dist/
+release-staging/
+.playwright/

@@ -1,0 +1,12 @@
+{
+  "vendor": "NovaStar",
+  "product": "Nova ProHD",
+  "processor": "CMS130",
+  "receiving_card": "AOWE F500 (256x128)",
+  "link_speed_mbps": 1000,
+  "refresh_hz": 60,
+  "color_depth_bits": 8,
+  "supports_provisioning": true,
+  "supports_telemetry": true,
+  "status": "verified"
+}

@@ -1,0 +1,18 @@
+﻿{
+    "adapter":  "Ethernet 8",
+    "interfaceGuid":  "{639BA941-B304-4947-9801-145B207BB7BD}",
+    "enabled":  [
+                    "ms_tcpip",
+                    "ms_lldp",
+                    "ms_rspndr",
+                    "ms_lltdio",
+                    "ms_msclient",
+                    "ms_server",
+                    "ms_tcpip6",
+                    "ms_pacer"
+                ],
+    "keptEnabled":  [
+                        "nmap_npcap"
+                    ],
+    "savedAt":  "2026-12-29T12:20:36.2096556+01:00"
+}

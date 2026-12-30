@@ -1,0 +1,765 @@
+{
+  "name": "LED_18x2_2304x512_RGB_v3_Master",
+  "current_scene": "MAIN_3_Zone_Mix",
+  "current_program_scene": "MAIN_3_Zone_Mix",
+  "scene_order": [
+    {
+      "name": "MAIN_3_Zone_Mix"
+    },
+    {
+      "name": "ALT_Wide_16x9_Focus"
+    },
+    {
+      "name": "ALT_Full_UltraWide"
+    },
+    {
+      "name": "Sub_Left_Zone"
+    },
+    {
+      "name": "Sub_Center_Zone"
+    },
+    {
+      "name": "Sub_Right_Zone"
+    },
+    {
+      "name": "Sub_RGB_Border_Controller"
+    }
+  ],
+  "sources": [
+    {
+      "id": "dshow_input",
+      "name": "ATEM_Live_Camera",
+      "settings": {
+        "buffering": 2,
+        "res_type": 1,
+        "resolution": "1920x1080",
+        "fps_type": 1,
+        "fps_matching": false,
+        "audio_output_mode": 0
+      },
+      "hotkeys": {}
+    },
+    {
+      "id": "ndi_source",
+      "name": "EasyWorship_NDI",
+      "settings": {
+        "ndi_bw_mode": 0,
+        "ndi_sync": 1
+      },
+      "hotkeys": {}
+    },
+    {
+      "id": "ffmpeg_source",
+      "name": "Zone_Motion_Backdrop",
+      "settings": {
+        "looping": true,
+        "hw_decode": true
+      },
+      "hotkeys": {}
+    },
+    {
+      "id": "ffmpeg_source",
+      "name": "Center_Branding_Loop",
+      "settings": {
+        "looping": true,
+        "hw_decode": true
+      },
+      "hotkeys": {}
+    },
+    {
+      "id": "ffmpeg_source",
+      "name": "Wide_Center_Video",
+      "settings": {
+        "looping": false,
+        "hw_decode": true
+      },
+      "hotkeys": {}
+    },
+    {
+      "id": "ffmpeg_source",
+      "name": "Full_UltraWide_Loop",
+      "settings": {
+        "looping": true,
+        "hw_decode": true
+      },
+      "hotkeys": {}
+    },
+    {
+      "id": "browser_source",
+      "name": "RGB_Style_1_Walk_Slow",
+      "settings": {
+        "is_local_file": false,
+        "url": "data:text/html;charset=utf-8,%3C%21DOCTYPE%20html%3E%3Chtml%3E%3Chead%3E%3Cstyle%3E%2A%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dhtml%2Cbody%7Bwidth%3A2304px%3Bheight%3A512px%3Bbackground%3Atransparent%3Boverflow%3Ahidden%3Bfont-family%3Asans-serif%7D.mask%7Bposition%3Aabsolute%3Binset%3A0%3Bborder-radius%3A36px%3Bbox-shadow%3A0%200%200%2060px%20%23000%3Bz-index%3A20%3Bpointer-events%3Anone%7D.fb%7Bposition%3Aabsolute%3Binset%3A4px%3Bborder-radius%3A32px%3Bborder%3A6px%20solid%20transparent%3Btransition%3Aall%20.5s%20ease%3Bpointer-events%3Anone%3Bopacity%3A0%7D.cr%7Bposition%3Aabsolute%3Binset%3A4px%3Bborder-radius%3A32px%3Bpadding%3A6px%3B-webkit-mask%3Alinear-gradient%28%23fff%200%200%29%20content-box%2Clinear-gradient%28%23fff%200%200%29%3B-webkit-mask-composite%3Axor%3Bmask-composite%3Aexclude%3Boverflow%3Ahidden%3Btransition%3Aopacity%20.5s%20ease%3Bpointer-events%3Anone%3Bopacity%3A0%7D.cb%7Bposition%3Aabsolute%3Bwidth%3A2600px%3Bheight%3A2600px%3Btop%3A50%25%3Bleft%3A50%25%3Btransform%3Atranslate%28-50%25%2C-50%25%29%3Bbackground%3Aconic-gradient%28from%200deg%2Ctransparent%200deg%2Ctransparent%20220deg%2C%23ff0055%20270deg%2C%2300f0ff%20315deg%2C%23fff%20350deg%2Ctransparent%20360deg%29%7Dbody.m1%20.cr%7Bopacity%3A1%7Dbody.m1%20.cb%7Banimation%3Awk%207s%20linear%20infinite%7Dbody.m2%20.cr%7Bopacity%3A1%7Dbody.m2%20.cb%7Banimation%3Awk%202.2s%20linear%20infinite%7Dbody.m3%20.fb%7Bopacity%3A1%3Banimation%3Arb%206s%20ease-in-out%20infinite%7Dbody.m4%20.fb%7Bopacity%3A1%3Banimation%3Agb%204.5s%20ease-in-out%20infinite%7Dbody.m5%20.fb%7Bopacity%3A.95%3Bborder-color%3A%2300f0ff%3Bbox-shadow%3A0%200%2014px%20rgba%280%2C240%2C255%2C.8%29%2Cinset%200%200%2014px%20rgba%280%2C240%2C255%2C.7%29%7Dbody.m6%20.fb%2Cbody.m6%20.cr%7Bopacity%3A0%7D%40keyframes%20wk%7B0%25%7Btransform%3Atranslate%28-50%25%2C-50%25%29%20rotate%280deg%29%7D100%25%7Btransform%3Atranslate%28-50%25%2C-50%25%29%20rotate%28360deg%29%7D%7D%40keyframes%20rb%7B0%25%2C100%25%7Bborder-color%3A%23ff0055%3Bbox-shadow%3A0%200%2012px%20rgba%28255%2C0%2C85%2C.75%29%2Cinset%200%200%2012px%20rgba%28255%2C0%2C85%2C.65%29%3Bopacity%3A.75%7D25%25%7Bborder-color%3A%2300f0ff%3Bbox-shadow%3A0%200%2022px%20rgba%280%2C240%2C255%2C1%29%2Cinset%200%200%2018px%20rgba%280%2C240%2C255%2C.9%29%3Bopacity%3A1%7D50%25%7Bborder-color%3A%238a2be2%3Bbox-shadow%3A0%200%2014px%20rgba%28138%2C43%2C226%2C.8%29%2Cinset%200%200%2014px%20rgba%28138%2C43%2C226%2C.7%29%3Bopacity%3A.75%7D75%25%7Bborder-color%3A%2300ff88%3Bbox-shadow%3A0%200%2022px%20rgba%280%2C255%2C136%2C1%29%2Cinset%200%200%2018px%20rgba%280%2C255%2C136%2C.9%29%3Bopacity%3A1%7D%7D%40keyframes%20gb%7B0%25%2C100%25%7Bborder-color%3A%23d4af37%3Bbox-shadow%3A0%200%2012px%20rgba%28212%2C175%2C55%2C.65%29%2Cinset%200%200%2012px%20rgba%28212%2C175%2C55%2C.55%29%3Bopacity%3A.75%7D50%25%7Bborder-color%3A%23ffe875%3Bbox-shadow%3A0%200%2024px%20rgba%28255%2C215%2C0%2C1%29%2Cinset%200%200%2018px%20rgba%28255%2C215%2C0%2C.9%29%3Bopacity%3A1%7D%7D.ctrl%7Bposition%3Aabsolute%3Btop%3A24px%3Bleft%3A50%25%3Btransform%3AtranslateX%28-50%25%29%3Bdisplay%3Aflex%3Bgap%3A10px%3Bbackground%3Argba%2815%2C18%2C25%2C.94%29%3Bpadding%3A12px%2018px%3Bborder-radius%3A12px%3Bborder%3A1px%20solid%20%233b4252%3Bopacity%3A0%3Btransition%3Aopacity%20.2s%20ease%3Bz-index%3A999%7Dbody%3Ahover%20.ctrl%7Bopacity%3A1%7Dbutton%7Bbackground%3A%23232834%3Bcolor%3A%23fff%3Bborder%3A1px%20solid%20%23475569%3Bpadding%3A8px%2014px%3Bborder-radius%3A6px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcursor%3Apointer%7Dbutton%3Ahover%7Bbackground%3A%232563eb%3Bborder-color%3A%2360a5fa%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%20class%3D%22m1%22%3E%3Cdiv%20class%3D%22mask%22%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22fb%22%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22cr%22%3E%3Cdiv%20class%3D%22cb%22%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22ctrl%22%3E%3Cbutton%20onclick%3D%22s%28%27m1%27%29%22%3E1.%20Walk%20Slow%20%28Ctrl%2B1%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m2%27%29%22%3E2.%20Worship%20Chase%20%28Ctrl%2B2%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m3%27%29%22%3E3.%20RGB%20Breath%20%28Ctrl%2B3%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m4%27%29%22%3E4.%20Royal%20Gold%20%28Ctrl%2B4%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m5%27%29%22%3E5.%20Static%20Frame%20%28Ctrl%2B5%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m6%27%29%22%3E6.%20Off%20%28Ctrl%2B6%29%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20s%28c%29%7Bdocument.body.className%3Dc%7Ddocument.addEventListener%28%27keydown%27%2Cfunction%28e%29%7Bif%28e.ctrlKey%29%7Bif%28e.key%3D%3D%3D%271%27%29s%28%27m1%27%29%3Bif%28e.key%3D%3D%3D%272%27%29s%28%27m2%27%29%3Bif%28e.key%3D%3D%3D%273%27%29s%28%27m3%27%29%3Bif%28e.key%3D%3D%3D%274%27%29s%28%27m4%27%29%3Bif%28e.key%3D%3D%3D%275%27%29s%28%27m5%27%29%3Bif%28e.key%3D%3D%3D%276%27%29s%28%27m6%27%29%3B%7D%7D%29%3B%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E",
+        "width": 2304,
+        "height": 512,
+        "fps": 60,
+        "fps_custom": true,
+        "reroute_audio": false,
+        "shutdown": false
+      },
+      "hotkeys": {}
+    },
+    {
+      "id": "browser_source",
+      "name": "RGB_Style_2_Worship_Chase",
+      "settings": {
+        "is_local_file": false,
+        "url": "data:text/html;charset=utf-8,%3C%21DOCTYPE%20html%3E%3Chtml%3E%3Chead%3E%3Cstyle%3E%2A%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dhtml%2Cbody%7Bwidth%3A2304px%3Bheight%3A512px%3Bbackground%3Atransparent%3Boverflow%3Ahidden%3Bfont-family%3Asans-serif%7D.mask%7Bposition%3Aabsolute%3Binset%3A0%3Bborder-radius%3A36px%3Bbox-shadow%3A0%200%200%2060px%20%23000%3Bz-index%3A20%3Bpointer-events%3Anone%7D.fb%7Bposition%3Aabsolute%3Binset%3A4px%3Bborder-radius%3A32px%3Bborder%3A6px%20solid%20transparent%3Btransition%3Aall%20.5s%20ease%3Bpointer-events%3Anone%3Bopacity%3A0%7D.cr%7Bposition%3Aabsolute%3Binset%3A4px%3Bborder-radius%3A32px%3Bpadding%3A6px%3B-webkit-mask%3Alinear-gradient%28%23fff%200%200%29%20content-box%2Clinear-gradient%28%23fff%200%200%29%3B-webkit-mask-composite%3Axor%3Bmask-composite%3Aexclude%3Boverflow%3Ahidden%3Btransition%3Aopacity%20.5s%20ease%3Bpointer-events%3Anone%3Bopacity%3A0%7D.cb%7Bposition%3Aabsolute%3Bwidth%3A2600px%3Bheight%3A2600px%3Btop%3A50%25%3Bleft%3A50%25%3Btransform%3Atranslate%28-50%25%2C-50%25%29%3Bbackground%3Aconic-gradient%28from%200deg%2Ctransparent%200deg%2Ctransparent%20220deg%2C%23ff0055%20270deg%2C%2300f0ff%20315deg%2C%23fff%20350deg%2Ctransparent%20360deg%29%7Dbody.m1%20.cr%7Bopacity%3A1%7Dbody.m1%20.cb%7Banimation%3Awk%207s%20linear%20infinite%7Dbody.m2%20.cr%7Bopacity%3A1%7Dbody.m2%20.cb%7Banimation%3Awk%202.2s%20linear%20infinite%7Dbody.m3%20.fb%7Bopacity%3A1%3Banimation%3Arb%206s%20ease-in-out%20infinite%7Dbody.m4%20.fb%7Bopacity%3A1%3Banimation%3Agb%204.5s%20ease-in-out%20infinite%7Dbody.m5%20.fb%7Bopacity%3A.95%3Bborder-color%3A%2300f0ff%3Bbox-shadow%3A0%200%2014px%20rgba%280%2C240%2C255%2C.8%29%2Cinset%200%200%2014px%20rgba%280%2C240%2C255%2C.7%29%7Dbody.m6%20.fb%2Cbody.m6%20.cr%7Bopacity%3A0%7D%40keyframes%20wk%7B0%25%7Btransform%3Atranslate%28-50%25%2C-50%25%29%20rotate%280deg%29%7D100%25%7Btransform%3Atranslate%28-50%25%2C-50%25%29%20rotate%28360deg%29%7D%7D%40keyframes%20rb%7B0%25%2C100%25%7Bborder-color%3A%23ff0055%3Bbox-shadow%3A0%200%2012px%20rgba%28255%2C0%2C85%2C.75%29%2Cinset%200%200%2012px%20rgba%28255%2C0%2C85%2C.65%29%3Bopacity%3A.75%7D25%25%7Bborder-color%3A%2300f0ff%3Bbox-shadow%3A0%200%2022px%20rgba%280%2C240%2C255%2C1%29%2Cinset%200%200%2018px%20rgba%280%2C240%2C255%2C.9%29%3Bopacity%3A1%7D50%25%7Bborder-color%3A%238a2be2%3Bbox-shadow%3A0%200%2014px%20rgba%28138%2C43%2C226%2C.8%29%2Cinset%200%200%2014px%20rgba%28138%2C43%2C226%2C.7%29%3Bopacity%3A.75%7D75%25%7Bborder-color%3A%2300ff88%3Bbox-shadow%3A0%200%2022px%20rgba%280%2C255%2C136%2C1%29%2Cinset%200%200%2018px%20rgba%280%2C255%2C136%2C.9%29%3Bopacity%3A1%7D%7D%40keyframes%20gb%7B0%25%2C100%25%7Bborder-color%3A%23d4af37%3Bbox-shadow%3A0%200%2012px%20rgba%28212%2C175%2C55%2C.65%29%2Cinset%200%200%2012px%20rgba%28212%2C175%2C55%2C.55%29%3Bopacity%3A.75%7D50%25%7Bborder-color%3A%23ffe875%3Bbox-shadow%3A0%200%2024px%20rgba%28255%2C215%2C0%2C1%29%2Cinset%200%200%2018px%20rgba%28255%2C215%2C0%2C.9%29%3Bopacity%3A1%7D%7D.ctrl%7Bposition%3Aabsolute%3Btop%3A24px%3Bleft%3A50%25%3Btransform%3AtranslateX%28-50%25%29%3Bdisplay%3Aflex%3Bgap%3A10px%3Bbackground%3Argba%2815%2C18%2C25%2C.94%29%3Bpadding%3A12px%2018px%3Bborder-radius%3A12px%3Bborder%3A1px%20solid%20%233b4252%3Bopacity%3A0%3Btransition%3Aopacity%20.2s%20ease%3Bz-index%3A999%7Dbody%3Ahover%20.ctrl%7Bopacity%3A1%7Dbutton%7Bbackground%3A%23232834%3Bcolor%3A%23fff%3Bborder%3A1px%20solid%20%23475569%3Bpadding%3A8px%2014px%3Bborder-radius%3A6px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcursor%3Apointer%7Dbutton%3Ahover%7Bbackground%3A%232563eb%3Bborder-color%3A%2360a5fa%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%20class%3D%22m2%22%3E%3Cdiv%20class%3D%22mask%22%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22fb%22%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22cr%22%3E%3Cdiv%20class%3D%22cb%22%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22ctrl%22%3E%3Cbutton%20onclick%3D%22s%28%27m1%27%29%22%3E1.%20Walk%20Slow%20%28Ctrl%2B1%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m2%27%29%22%3E2.%20Worship%20Chase%20%28Ctrl%2B2%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m3%27%29%22%3E3.%20RGB%20Breath%20%28Ctrl%2B3%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m4%27%29%22%3E4.%20Royal%20Gold%20%28Ctrl%2B4%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m5%27%29%22%3E5.%20Static%20Frame%20%28Ctrl%2B5%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m6%27%29%22%3E6.%20Off%20%28Ctrl%2B6%29%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20s%28c%29%7Bdocument.body.className%3Dc%7Ddocument.addEventListener%28%27keydown%27%2Cfunction%28e%29%7Bif%28e.ctrlKey%29%7Bif%28e.key%3D%3D%3D%271%27%29s%28%27m1%27%29%3Bif%28e.key%3D%3D%3D%272%27%29s%28%27m2%27%29%3Bif%28e.key%3D%3D%3D%273%27%29s%28%27m3%27%29%3Bif%28e.key%3D%3D%3D%274%27%29s%28%27m4%27%29%3Bif%28e.key%3D%3D%3D%275%27%29s%28%27m5%27%29%3Bif%28e.key%3D%3D%3D%276%27%29s%28%27m6%27%29%3B%7D%7D%29%3B%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E",
+        "width": 2304,
+        "height": 512,
+        "fps": 60,
+        "fps_custom": true,
+        "reroute_audio": false,
+        "shutdown": false
+      },
+      "hotkeys": {}
+    },
+    {
+      "id": "browser_source",
+      "name": "RGB_Style_3_Breath_Glow",
+      "settings": {
+        "is_local_file": false,
+        "url": "data:text/html;charset=utf-8,%3C%21DOCTYPE%20html%3E%3Chtml%3E%3Chead%3E%3Cstyle%3E%2A%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dhtml%2Cbody%7Bwidth%3A2304px%3Bheight%3A512px%3Bbackground%3Atransparent%3Boverflow%3Ahidden%3Bfont-family%3Asans-serif%7D.mask%7Bposition%3Aabsolute%3Binset%3A0%3Bborder-radius%3A36px%3Bbox-shadow%3A0%200%200%2060px%20%23000%3Bz-index%3A20%3Bpointer-events%3Anone%7D.fb%7Bposition%3Aabsolute%3Binset%3A4px%3Bborder-radius%3A32px%3Bborder%3A6px%20solid%20transparent%3Btransition%3Aall%20.5s%20ease%3Bpointer-events%3Anone%3Bopacity%3A0%7D.cr%7Bposition%3Aabsolute%3Binset%3A4px%3Bborder-radius%3A32px%3Bpadding%3A6px%3B-webkit-mask%3Alinear-gradient%28%23fff%200%200%29%20content-box%2Clinear-gradient%28%23fff%200%200%29%3B-webkit-mask-composite%3Axor%3Bmask-composite%3Aexclude%3Boverflow%3Ahidden%3Btransition%3Aopacity%20.5s%20ease%3Bpointer-events%3Anone%3Bopacity%3A0%7D.cb%7Bposition%3Aabsolute%3Bwidth%3A2600px%3Bheight%3A2600px%3Btop%3A50%25%3Bleft%3A50%25%3Btransform%3Atranslate%28-50%25%2C-50%25%29%3Bbackground%3Aconic-gradient%28from%200deg%2Ctransparent%200deg%2Ctransparent%20220deg%2C%23ff0055%20270deg%2C%2300f0ff%20315deg%2C%23fff%20350deg%2Ctransparent%20360deg%29%7Dbody.m1%20.cr%7Bopacity%3A1%7Dbody.m1%20.cb%7Banimation%3Awk%207s%20linear%20infinite%7Dbody.m2%20.cr%7Bopacity%3A1%7Dbody.m2%20.cb%7Banimation%3Awk%202.2s%20linear%20infinite%7Dbody.m3%20.fb%7Bopacity%3A1%3Banimation%3Arb%206s%20ease-in-out%20infinite%7Dbody.m4%20.fb%7Bopacity%3A1%3Banimation%3Agb%204.5s%20ease-in-out%20infinite%7Dbody.m5%20.fb%7Bopacity%3A.95%3Bborder-color%3A%2300f0ff%3Bbox-shadow%3A0%200%2014px%20rgba%280%2C240%2C255%2C.8%29%2Cinset%200%200%2014px%20rgba%280%2C240%2C255%2C.7%29%7Dbody.m6%20.fb%2Cbody.m6%20.cr%7Bopacity%3A0%7D%40keyframes%20wk%7B0%25%7Btransform%3Atranslate%28-50%25%2C-50%25%29%20rotate%280deg%29%7D100%25%7Btransform%3Atranslate%28-50%25%2C-50%25%29%20rotate%28360deg%29%7D%7D%40keyframes%20rb%7B0%25%2C100%25%7Bborder-color%3A%23ff0055%3Bbox-shadow%3A0%200%2012px%20rgba%28255%2C0%2C85%2C.75%29%2Cinset%200%200%2012px%20rgba%28255%2C0%2C85%2C.65%29%3Bopacity%3A.75%7D25%25%7Bborder-color%3A%2300f0ff%3Bbox-shadow%3A0%200%2022px%20rgba%280%2C240%2C255%2C1%29%2Cinset%200%200%2018px%20rgba%280%2C240%2C255%2C.9%29%3Bopacity%3A1%7D50%25%7Bborder-color%3A%238a2be2%3Bbox-shadow%3A0%200%2014px%20rgba%28138%2C43%2C226%2C.8%29%2Cinset%200%200%2014px%20rgba%28138%2C43%2C226%2C.7%29%3Bopacity%3A.75%7D75%25%7Bborder-color%3A%2300ff88%3Bbox-shadow%3A0%200%2022px%20rgba%280%2C255%2C136%2C1%29%2Cinset%200%200%2018px%20rgba%280%2C255%2C136%2C.9%29%3Bopacity%3A1%7D%7D%40keyframes%20gb%7B0%25%2C100%25%7Bborder-color%3A%23d4af37%3Bbox-shadow%3A0%200%2012px%20rgba%28212%2C175%2C55%2C.65%29%2Cinset%200%200%2012px%20rgba%28212%2C175%2C55%2C.55%29%3Bopacity%3A.75%7D50%25%7Bborder-color%3A%23ffe875%3Bbox-shadow%3A0%200%2024px%20rgba%28255%2C215%2C0%2C1%29%2Cinset%200%200%2018px%20rgba%28255%2C215%2C0%2C.9%29%3Bopacity%3A1%7D%7D.ctrl%7Bposition%3Aabsolute%3Btop%3A24px%3Bleft%3A50%25%3Btransform%3AtranslateX%28-50%25%29%3Bdisplay%3Aflex%3Bgap%3A10px%3Bbackground%3Argba%2815%2C18%2C25%2C.94%29%3Bpadding%3A12px%2018px%3Bborder-radius%3A12px%3Bborder%3A1px%20solid%20%233b4252%3Bopacity%3A0%3Btransition%3Aopacity%20.2s%20ease%3Bz-index%3A999%7Dbody%3Ahover%20.ctrl%7Bopacity%3A1%7Dbutton%7Bbackground%3A%23232834%3Bcolor%3A%23fff%3Bborder%3A1px%20solid%20%23475569%3Bpadding%3A8px%2014px%3Bborder-radius%3A6px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcursor%3Apointer%7Dbutton%3Ahover%7Bbackground%3A%232563eb%3Bborder-color%3A%2360a5fa%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%20class%3D%22m3%22%3E%3Cdiv%20class%3D%22mask%22%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22fb%22%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22cr%22%3E%3Cdiv%20class%3D%22cb%22%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22ctrl%22%3E%3Cbutton%20onclick%3D%22s%28%27m1%27%29%22%3E1.%20Walk%20Slow%20%28Ctrl%2B1%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m2%27%29%22%3E2.%20Worship%20Chase%20%28Ctrl%2B2%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m3%27%29%22%3E3.%20RGB%20Breath%20%28Ctrl%2B3%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m4%27%29%22%3E4.%20Royal%20Gold%20%28Ctrl%2B4%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m5%27%29%22%3E5.%20Static%20Frame%20%28Ctrl%2B5%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m6%27%29%22%3E6.%20Off%20%28Ctrl%2B6%29%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20s%28c%29%7Bdocument.body.className%3Dc%7Ddocument.addEventListener%28%27keydown%27%2Cfunction%28e%29%7Bif%28e.ctrlKey%29%7Bif%28e.key%3D%3D%3D%271%27%29s%28%27m1%27%29%3Bif%28e.key%3D%3D%3D%272%27%29s%28%27m2%27%29%3Bif%28e.key%3D%3D%3D%273%27%29s%28%27m3%27%29%3Bif%28e.key%3D%3D%3D%274%27%29s%28%27m4%27%29%3Bif%28e.key%3D%3D%3D%275%27%29s%28%27m5%27%29%3Bif%28e.key%3D%3D%3D%276%27%29s%28%27m6%27%29%3B%7D%7D%29%3B%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E",
+        "width": 2304,
+        "height": 512,
+        "fps": 60,
+        "fps_custom": true,
+        "reroute_audio": false,
+        "shutdown": false
+      },
+      "hotkeys": {}
+    },
+    {
+      "id": "browser_source",
+      "name": "RGB_Style_4_Royal_Gold",
+      "settings": {
+        "is_local_file": false,
+        "url": "data:text/html;charset=utf-8,%3C%21DOCTYPE%20html%3E%3Chtml%3E%3Chead%3E%3Cstyle%3E%2A%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dhtml%2Cbody%7Bwidth%3A2304px%3Bheight%3A512px%3Bbackground%3Atransparent%3Boverflow%3Ahidden%3Bfont-family%3Asans-serif%7D.mask%7Bposition%3Aabsolute%3Binset%3A0%3Bborder-radius%3A36px%3Bbox-shadow%3A0%200%200%2060px%20%23000%3Bz-index%3A20%3Bpointer-events%3Anone%7D.fb%7Bposition%3Aabsolute%3Binset%3A4px%3Bborder-radius%3A32px%3Bborder%3A6px%20solid%20transparent%3Btransition%3Aall%20.5s%20ease%3Bpointer-events%3Anone%3Bopacity%3A0%7D.cr%7Bposition%3Aabsolute%3Binset%3A4px%3Bborder-radius%3A32px%3Bpadding%3A6px%3B-webkit-mask%3Alinear-gradient%28%23fff%200%200%29%20content-box%2Clinear-gradient%28%23fff%200%200%29%3B-webkit-mask-composite%3Axor%3Bmask-composite%3Aexclude%3Boverflow%3Ahidden%3Btransition%3Aopacity%20.5s%20ease%3Bpointer-events%3Anone%3Bopacity%3A0%7D.cb%7Bposition%3Aabsolute%3Bwidth%3A2600px%3Bheight%3A2600px%3Btop%3A50%25%3Bleft%3A50%25%3Btransform%3Atranslate%28-50%25%2C-50%25%29%3Bbackground%3Aconic-gradient%28from%200deg%2Ctransparent%200deg%2Ctransparent%20220deg%2C%23ff0055%20270deg%2C%2300f0ff%20315deg%2C%23fff%20350deg%2Ctransparent%20360deg%29%7Dbody.m1%20.cr%7Bopacity%3A1%7Dbody.m1%20.cb%7Banimation%3Awk%207s%20linear%20infinite%7Dbody.m2%20.cr%7Bopacity%3A1%7Dbody.m2%20.cb%7Banimation%3Awk%202.2s%20linear%20infinite%7Dbody.m3%20.fb%7Bopacity%3A1%3Banimation%3Arb%206s%20ease-in-out%20infinite%7Dbody.m4%20.fb%7Bopacity%3A1%3Banimation%3Agb%204.5s%20ease-in-out%20infinite%7Dbody.m5%20.fb%7Bopacity%3A.95%3Bborder-color%3A%2300f0ff%3Bbox-shadow%3A0%200%2014px%20rgba%280%2C240%2C255%2C.8%29%2Cinset%200%200%2014px%20rgba%280%2C240%2C255%2C.7%29%7Dbody.m6%20.fb%2Cbody.m6%20.cr%7Bopacity%3A0%7D%40keyframes%20wk%7B0%25%7Btransform%3Atranslate%28-50%25%2C-50%25%29%20rotate%280deg%29%7D100%25%7Btransform%3Atranslate%28-50%25%2C-50%25%29%20rotate%28360deg%29%7D%7D%40keyframes%20rb%7B0%25%2C100%25%7Bborder-color%3A%23ff0055%3Bbox-shadow%3A0%200%2012px%20rgba%28255%2C0%2C85%2C.75%29%2Cinset%200%200%2012px%20rgba%28255%2C0%2C85%2C.65%29%3Bopacity%3A.75%7D25%25%7Bborder-color%3A%2300f0ff%3Bbox-shadow%3A0%200%2022px%20rgba%280%2C240%2C255%2C1%29%2Cinset%200%200%2018px%20rgba%280%2C240%2C255%2C.9%29%3Bopacity%3A1%7D50%25%7Bborder-color%3A%238a2be2%3Bbox-shadow%3A0%200%2014px%20rgba%28138%2C43%2C226%2C.8%29%2Cinset%200%200%2014px%20rgba%28138%2C43%2C226%2C.7%29%3Bopacity%3A.75%7D75%25%7Bborder-color%3A%2300ff88%3Bbox-shadow%3A0%200%2022px%20rgba%280%2C255%2C136%2C1%29%2Cinset%200%200%2018px%20rgba%280%2C255%2C136%2C.9%29%3Bopacity%3A1%7D%7D%40keyframes%20gb%7B0%25%2C100%25%7Bborder-color%3A%23d4af37%3Bbox-shadow%3A0%200%2012px%20rgba%28212%2C175%2C55%2C.65%29%2Cinset%200%200%2012px%20rgba%28212%2C175%2C55%2C.55%29%3Bopacity%3A.75%7D50%25%7Bborder-color%3A%23ffe875%3Bbox-shadow%3A0%200%2024px%20rgba%28255%2C215%2C0%2C1%29%2Cinset%200%200%2018px%20rgba%28255%2C215%2C0%2C.9%29%3Bopacity%3A1%7D%7D.ctrl%7Bposition%3Aabsolute%3Btop%3A24px%3Bleft%3A50%25%3Btransform%3AtranslateX%28-50%25%29%3Bdisplay%3Aflex%3Bgap%3A10px%3Bbackground%3Argba%2815%2C18%2C25%2C.94%29%3Bpadding%3A12px%2018px%3Bborder-radius%3A12px%3Bborder%3A1px%20solid%20%233b4252%3Bopacity%3A0%3Btransition%3Aopacity%20.2s%20ease%3Bz-index%3A999%7Dbody%3Ahover%20.ctrl%7Bopacity%3A1%7Dbutton%7Bbackground%3A%23232834%3Bcolor%3A%23fff%3Bborder%3A1px%20solid%20%23475569%3Bpadding%3A8px%2014px%3Bborder-radius%3A6px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcursor%3Apointer%7Dbutton%3Ahover%7Bbackground%3A%232563eb%3Bborder-color%3A%2360a5fa%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%20class%3D%22m4%22%3E%3Cdiv%20class%3D%22mask%22%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22fb%22%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22cr%22%3E%3Cdiv%20class%3D%22cb%22%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22ctrl%22%3E%3Cbutton%20onclick%3D%22s%28%27m1%27%29%22%3E1.%20Walk%20Slow%20%28Ctrl%2B1%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m2%27%29%22%3E2.%20Worship%20Chase%20%28Ctrl%2B2%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m3%27%29%22%3E3.%20RGB%20Breath%20%28Ctrl%2B3%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m4%27%29%22%3E4.%20Royal%20Gold%20%28Ctrl%2B4%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m5%27%29%22%3E5.%20Static%20Frame%20%28Ctrl%2B5%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m6%27%29%22%3E6.%20Off%20%28Ctrl%2B6%29%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20s%28c%29%7Bdocument.body.className%3Dc%7Ddocument.addEventListener%28%27keydown%27%2Cfunction%28e%29%7Bif%28e.ctrlKey%29%7Bif%28e.key%3D%3D%3D%271%27%29s%28%27m1%27%29%3Bif%28e.key%3D%3D%3D%272%27%29s%28%27m2%27%29%3Bif%28e.key%3D%3D%3D%273%27%29s%28%27m3%27%29%3Bif%28e.key%3D%3D%3D%274%27%29s%28%27m4%27%29%3Bif%28e.key%3D%3D%3D%275%27%29s%28%27m5%27%29%3Bif%28e.key%3D%3D%3D%276%27%29s%28%27m6%27%29%3B%7D%7D%29%3B%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E",
+        "width": 2304,
+        "height": 512,
+        "fps": 60,
+        "fps_custom": true,
+        "reroute_audio": false,
+        "shutdown": false
+      },
+      "hotkeys": {}
+    },
+    {
+      "id": "browser_source",
+      "name": "RGB_Style_5_Static_Or_Off",
+      "settings": {
+        "is_local_file": false,
+        "url": "data:text/html;charset=utf-8,%3C%21DOCTYPE%20html%3E%3Chtml%3E%3Chead%3E%3Cstyle%3E%2A%7Bbox-sizing%3Aborder-box%3Bmargin%3A0%3Bpadding%3A0%7Dhtml%2Cbody%7Bwidth%3A2304px%3Bheight%3A512px%3Bbackground%3Atransparent%3Boverflow%3Ahidden%3Bfont-family%3Asans-serif%7D.mask%7Bposition%3Aabsolute%3Binset%3A0%3Bborder-radius%3A36px%3Bbox-shadow%3A0%200%200%2060px%20%23000%3Bz-index%3A20%3Bpointer-events%3Anone%7D.fb%7Bposition%3Aabsolute%3Binset%3A4px%3Bborder-radius%3A32px%3Bborder%3A6px%20solid%20transparent%3Btransition%3Aall%20.5s%20ease%3Bpointer-events%3Anone%3Bopacity%3A0%7D.cr%7Bposition%3Aabsolute%3Binset%3A4px%3Bborder-radius%3A32px%3Bpadding%3A6px%3B-webkit-mask%3Alinear-gradient%28%23fff%200%200%29%20content-box%2Clinear-gradient%28%23fff%200%200%29%3B-webkit-mask-composite%3Axor%3Bmask-composite%3Aexclude%3Boverflow%3Ahidden%3Btransition%3Aopacity%20.5s%20ease%3Bpointer-events%3Anone%3Bopacity%3A0%7D.cb%7Bposition%3Aabsolute%3Bwidth%3A2600px%3Bheight%3A2600px%3Btop%3A50%25%3Bleft%3A50%25%3Btransform%3Atranslate%28-50%25%2C-50%25%29%3Bbackground%3Aconic-gradient%28from%200deg%2Ctransparent%200deg%2Ctransparent%20220deg%2C%23ff0055%20270deg%2C%2300f0ff%20315deg%2C%23fff%20350deg%2Ctransparent%20360deg%29%7Dbody.m1%20.cr%7Bopacity%3A1%7Dbody.m1%20.cb%7Banimation%3Awk%207s%20linear%20infinite%7Dbody.m2%20.cr%7Bopacity%3A1%7Dbody.m2%20.cb%7Banimation%3Awk%202.2s%20linear%20infinite%7Dbody.m3%20.fb%7Bopacity%3A1%3Banimation%3Arb%206s%20ease-in-out%20infinite%7Dbody.m4%20.fb%7Bopacity%3A1%3Banimation%3Agb%204.5s%20ease-in-out%20infinite%7Dbody.m5%20.fb%7Bopacity%3A.95%3Bborder-color%3A%2300f0ff%3Bbox-shadow%3A0%200%2014px%20rgba%280%2C240%2C255%2C.8%29%2Cinset%200%200%2014px%20rgba%280%2C240%2C255%2C.7%29%7Dbody.m6%20.fb%2Cbody.m6%20.cr%7Bopacity%3A0%7D%40keyframes%20wk%7B0%25%7Btransform%3Atranslate%28-50%25%2C-50%25%29%20rotate%280deg%29%7D100%25%7Btransform%3Atranslate%28-50%25%2C-50%25%29%20rotate%28360deg%29%7D%7D%40keyframes%20rb%7B0%25%2C100%25%7Bborder-color%3A%23ff0055%3Bbox-shadow%3A0%200%2012px%20rgba%28255%2C0%2C85%2C.75%29%2Cinset%200%200%2012px%20rgba%28255%2C0%2C85%2C.65%29%3Bopacity%3A.75%7D25%25%7Bborder-color%3A%2300f0ff%3Bbox-shadow%3A0%200%2022px%20rgba%280%2C240%2C255%2C1%29%2Cinset%200%200%2018px%20rgba%280%2C240%2C255%2C.9%29%3Bopacity%3A1%7D50%25%7Bborder-color%3A%238a2be2%3Bbox-shadow%3A0%200%2014px%20rgba%28138%2C43%2C226%2C.8%29%2Cinset%200%200%2014px%20rgba%28138%2C43%2C226%2C.7%29%3Bopacity%3A.75%7D75%25%7Bborder-color%3A%2300ff88%3Bbox-shadow%3A0%200%2022px%20rgba%280%2C255%2C136%2C1%29%2Cinset%200%200%2018px%20rgba%280%2C255%2C136%2C.9%29%3Bopacity%3A1%7D%7D%40keyframes%20gb%7B0%25%2C100%25%7Bborder-color%3A%23d4af37%3Bbox-shadow%3A0%200%2012px%20rgba%28212%2C175%2C55%2C.65%29%2Cinset%200%200%2012px%20rgba%28212%2C175%2C55%2C.55%29%3Bopacity%3A.75%7D50%25%7Bborder-color%3A%23ffe875%3Bbox-shadow%3A0%200%2024px%20rgba%28255%2C215%2C0%2C1%29%2Cinset%200%200%2018px%20rgba%28255%2C215%2C0%2C.9%29%3Bopacity%3A1%7D%7D.ctrl%7Bposition%3Aabsolute%3Btop%3A24px%3Bleft%3A50%25%3Btransform%3AtranslateX%28-50%25%29%3Bdisplay%3Aflex%3Bgap%3A10px%3Bbackground%3Argba%2815%2C18%2C25%2C.94%29%3Bpadding%3A12px%2018px%3Bborder-radius%3A12px%3Bborder%3A1px%20solid%20%233b4252%3Bopacity%3A0%3Btransition%3Aopacity%20.2s%20ease%3Bz-index%3A999%7Dbody%3Ahover%20.ctrl%7Bopacity%3A1%7Dbutton%7Bbackground%3A%23232834%3Bcolor%3A%23fff%3Bborder%3A1px%20solid%20%23475569%3Bpadding%3A8px%2014px%3Bborder-radius%3A6px%3Bfont-size%3A14px%3Bfont-weight%3A600%3Bcursor%3Apointer%7Dbutton%3Ahover%7Bbackground%3A%232563eb%3Bborder-color%3A%2360a5fa%7D%3C%2Fstyle%3E%3C%2Fhead%3E%3Cbody%20class%3D%22m5%22%3E%3Cdiv%20class%3D%22mask%22%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22fb%22%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22cr%22%3E%3Cdiv%20class%3D%22cb%22%3E%3C%2Fdiv%3E%3C%2Fdiv%3E%3Cdiv%20class%3D%22ctrl%22%3E%3Cbutton%20onclick%3D%22s%28%27m1%27%29%22%3E1.%20Walk%20Slow%20%28Ctrl%2B1%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m2%27%29%22%3E2.%20Worship%20Chase%20%28Ctrl%2B2%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m3%27%29%22%3E3.%20RGB%20Breath%20%28Ctrl%2B3%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m4%27%29%22%3E4.%20Royal%20Gold%20%28Ctrl%2B4%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m5%27%29%22%3E5.%20Static%20Frame%20%28Ctrl%2B5%29%3C%2Fbutton%3E%3Cbutton%20onclick%3D%22s%28%27m6%27%29%22%3E6.%20Off%20%28Ctrl%2B6%29%3C%2Fbutton%3E%3C%2Fdiv%3E%3Cscript%3Efunction%20s%28c%29%7Bdocument.body.className%3Dc%7Ddocument.addEventListener%28%27keydown%27%2Cfunction%28e%29%7Bif%28e.ctrlKey%29%7Bif%28e.key%3D%3D%3D%271%27%29s%28%27m1%27%29%3Bif%28e.key%3D%3D%3D%272%27%29s%28%27m2%27%29%3Bif%28e.key%3D%3D%3D%273%27%29s%28%27m3%27%29%3Bif%28e.key%3D%3D%3D%274%27%29s%28%27m4%27%29%3Bif%28e.key%3D%3D%3D%275%27%29s%28%27m5%27%29%3Bif%28e.key%3D%3D%3D%276%27%29s%28%27m6%27%29%3B%7D%7D%29%3B%3C%2Fscript%3E%3C%2Fbody%3E%3C%2Fhtml%3E",
+        "width": 2304,
+        "height": 512,
+        "fps": 60,
+        "fps_custom": true,
+        "reroute_audio": false,
+        "shutdown": false
+      },
+      "hotkeys": {}
+    },
+    {
+      "id": "scene",
+      "name": "Sub_RGB_Border_Controller",
+      "settings": {
+        "items": [
+          {
+            "name": "RGB_Style_1_Walk_Slow",
+            "visible": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 2304,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          },
+          {
+            "name": "RGB_Style_2_Worship_Chase",
+            "visible": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 2304,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          },
+          {
+            "name": "RGB_Style_3_Breath_Glow",
+            "visible": true,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 2304,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          },
+          {
+            "name": "RGB_Style_4_Royal_Gold",
+            "visible": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 2304,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          },
+          {
+            "name": "RGB_Style_5_Static_Or_Off",
+            "visible": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 2304,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          }
+        ]
+      },
+      "hotkeys": {
+        "libobs.show_scene_item.RGB_Style_1_Walk_Slow": [
+          {
+            "key": "OBS_KEY_1",
+            "control": true
+          }
+        ],
+        "libobs.hide_scene_item.RGB_Style_1_Walk_Slow": [
+          {
+            "key": "OBS_KEY_2",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_3",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_4",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_5",
+            "control": true
+          }
+        ],
+        "libobs.show_scene_item.RGB_Style_2_Worship_Chase": [
+          {
+            "key": "OBS_KEY_2",
+            "control": true
+          }
+        ],
+        "libobs.hide_scene_item.RGB_Style_2_Worship_Chase": [
+          {
+            "key": "OBS_KEY_1",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_3",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_4",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_5",
+            "control": true
+          }
+        ],
+        "libobs.show_scene_item.RGB_Style_3_Breath_Glow": [
+          {
+            "key": "OBS_KEY_3",
+            "control": true
+          }
+        ],
+        "libobs.hide_scene_item.RGB_Style_3_Breath_Glow": [
+          {
+            "key": "OBS_KEY_1",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_2",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_4",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_5",
+            "control": true
+          }
+        ],
+        "libobs.show_scene_item.RGB_Style_4_Royal_Gold": [
+          {
+            "key": "OBS_KEY_4",
+            "control": true
+          }
+        ],
+        "libobs.hide_scene_item.RGB_Style_4_Royal_Gold": [
+          {
+            "key": "OBS_KEY_1",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_2",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_3",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_5",
+            "control": true
+          }
+        ],
+        "libobs.show_scene_item.RGB_Style_5_Static_Or_Off": [
+          {
+            "key": "OBS_KEY_5",
+            "control": true
+          }
+        ],
+        "libobs.hide_scene_item.RGB_Style_5_Static_Or_Off": [
+          {
+            "key": "OBS_KEY_1",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_2",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_3",
+            "control": true
+          },
+          {
+            "key": "OBS_KEY_4",
+            "control": true
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene",
+      "name": "Sub_Left_Zone",
+      "settings": {
+        "items": [
+          {
+            "name": "Zone_Motion_Backdrop",
+            "visible": true,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 768,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          },
+          {
+            "name": "EasyWorship_NDI",
+            "visible": false,
+            "pos": {
+              "x": 0,
+              "y": 40
+            },
+            "bounds": {
+              "x": 768,
+              "y": 432
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          },
+          {
+            "name": "ATEM_Live_Camera",
+            "visible": true,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 768,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          }
+        ]
+      },
+      "hotkeys": {
+        "libobs.show_scene_item.ATEM_Live_Camera": [
+          {
+            "key": "OBS_KEY_F1"
+          }
+        ],
+        "libobs.hide_scene_item.EasyWorship_NDI": [
+          {
+            "key": "OBS_KEY_F1"
+          }
+        ],
+        "libobs.show_scene_item.EasyWorship_NDI": [
+          {
+            "key": "OBS_KEY_F2"
+          }
+        ],
+        "libobs.hide_scene_item.ATEM_Live_Camera": [
+          {
+            "key": "OBS_KEY_F2"
+          }
+        ],
+        "libobs.hide_scene_item.ATEM_Live_Camera.1": [
+          {
+            "key": "OBS_KEY_F3"
+          }
+        ],
+        "libobs.hide_scene_item.EasyWorship_NDI.1": [
+          {
+            "key": "OBS_KEY_F3"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene",
+      "name": "Sub_Center_Zone",
+      "settings": {
+        "items": [
+          {
+            "name": "Center_Branding_Loop",
+            "visible": true,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 768,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          },
+          {
+            "name": "EasyWorship_NDI",
+            "visible": true,
+            "pos": {
+              "x": 0,
+              "y": 40
+            },
+            "bounds": {
+              "x": 768,
+              "y": 432
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          },
+          {
+            "name": "ATEM_Live_Camera",
+            "visible": false,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 768,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          }
+        ]
+      },
+      "hotkeys": {
+        "libobs.show_scene_item.ATEM_Live_Camera": [
+          {
+            "key": "OBS_KEY_F4"
+          }
+        ],
+        "libobs.hide_scene_item.EasyWorship_NDI": [
+          {
+            "key": "OBS_KEY_F4"
+          }
+        ],
+        "libobs.show_scene_item.EasyWorship_NDI": [
+          {
+            "key": "OBS_KEY_F5"
+          }
+        ],
+        "libobs.hide_scene_item.ATEM_Live_Camera": [
+          {
+            "key": "OBS_KEY_F5"
+          }
+        ],
+        "libobs.hide_scene_item.ATEM_Live_Camera.1": [
+          {
+            "key": "OBS_KEY_F6"
+          }
+        ],
+        "libobs.hide_scene_item.EasyWorship_NDI.1": [
+          {
+            "key": "OBS_KEY_F6"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene",
+      "name": "Sub_Right_Zone",
+      "settings": {
+        "items": [
+          {
+            "name": "Zone_Motion_Backdrop",
+            "visible": true,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 768,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          },
+          {
+            "name": "EasyWorship_NDI",
+            "visible": false,
+            "pos": {
+              "x": 0,
+              "y": 40
+            },
+            "bounds": {
+              "x": 768,
+              "y": 432
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          },
+          {
+            "name": "ATEM_Live_Camera",
+            "visible": true,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 768,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          }
+        ]
+      },
+      "hotkeys": {
+        "libobs.show_scene_item.ATEM_Live_Camera": [
+          {
+            "key": "OBS_KEY_F7"
+          }
+        ],
+        "libobs.hide_scene_item.EasyWorship_NDI": [
+          {
+            "key": "OBS_KEY_F7"
+          }
+        ],
+        "libobs.show_scene_item.EasyWorship_NDI": [
+          {
+            "key": "OBS_KEY_F8"
+          }
+        ],
+        "libobs.hide_scene_item.ATEM_Live_Camera": [
+          {
+            "key": "OBS_KEY_F8"
+          }
+        ],
+        "libobs.hide_scene_item.ATEM_Live_Camera.1": [
+          {
+            "key": "OBS_KEY_F9"
+          }
+        ],
+        "libobs.hide_scene_item.EasyWorship_NDI.1": [
+          {
+            "key": "OBS_KEY_F9"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene",
+      "name": "MAIN_3_Zone_Mix",
+      "hotkeys": {
+        "OBSBasic.SelectScene": [
+          {
+            "key": "OBS_KEY_F10"
+          }
+        ]
+      },
+      "settings": {
+        "items": [
+          {
+            "name": "Sub_Left_Zone",
+            "visible": true,
+            "pos": {
+              "x": 0,
+              "y": 0
+            }
+          },
+          {
+            "name": "Sub_Center_Zone",
+            "visible": true,
+            "pos": {
+              "x": 768,
+              "y": 0
+            }
+          },
+          {
+            "name": "Sub_Right_Zone",
+            "visible": true,
+            "pos": {
+              "x": 1536,
+              "y": 0
+            }
+          },
+          {
+            "name": "Sub_RGB_Border_Controller",
+            "visible": true,
+            "locked": true,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 2304,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene",
+      "name": "ALT_Wide_16x9_Focus",
+      "hotkeys": {
+        "OBSBasic.SelectScene": [
+          {
+            "key": "OBS_KEY_F11"
+          }
+        ]
+      },
+      "settings": {
+        "items": [
+          {
+            "name": "Full_UltraWide_Loop",
+            "visible": true,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 2304,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          },
+          {
+            "name": "Wide_Center_Video",
+            "visible": true,
+            "pos": {
+              "x": 697,
+              "y": 0
+            },
+            "bounds": {
+              "x": 910,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          },
+          {
+            "name": "Sub_RGB_Border_Controller",
+            "visible": true,
+            "locked": true,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 2304,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene",
+      "name": "ALT_Full_UltraWide",
+      "hotkeys": {
+        "OBSBasic.SelectScene": [
+          {
+            "key": "OBS_KEY_F12"
+          }
+        ]
+      },
+      "settings": {
+        "items": [
+          {
+            "name": "Full_UltraWide_Loop",
+            "visible": true,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 2304,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          },
+          {
+            "name": "Sub_RGB_Border_Controller",
+            "visible": true,
+            "locked": true,
+            "pos": {
+              "x": 0,
+              "y": 0
+            },
+            "bounds": {
+              "x": 2304,
+              "y": 512
+            },
+            "bounds_type": 2,
+            "bounds_align": 0
+          }
+        ]
+      }
+    }
+  ]
+}

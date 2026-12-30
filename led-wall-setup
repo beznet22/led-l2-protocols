@@ -1,0 +1,489 @@
+#!/usr/bin/env bash
+# LED Wall setup for Windows — double-click install.cmd (or use the desktop
+# buttons this script creates: Update / Reset-Install / Uninstall).
+#
+# No arguments  -> menu (Install or Update/Reset/Uninstall, depending on state)
+# --update      -> download latest GitHub release, back up, fresh-install it
+# --fresh       -> reset to scratch (backup first), then install templates
+# --uninstall   -> remove LED profile + collection (+ optional EDID), reset defaults
+# --dry-run     -> print every action, change nothing (combine with env below)
+#
+# Test overrides (posix paths): LED_OBS_APPDATA, LED_USERPROFILE, LED_DESKTOP,
+# LED_SKIP_SHORTCUTS=1. Release repo: LED_REPO=owner/repo (default below).
+
+LED_REPO="${LED_REPO:-beznet22/led-l2-protocols}"
+DRYRUN=0
+ACTION=""
+for a in "$@"; do
+  case "$a" in
+    --dry-run) DRYRUN=1 ;;
+    --update|--fresh|--uninstall) ACTION="$a" ;;
+    *) echo "Unknown option: $a" >&2; exit 2 ;;
+  esac
+done
+
+# ---------- path resolution ----------
+wpath() { if command -v cygpath >/dev/null 2>&1; then cygpath -w "$1"; else echo "$1"; fi; }
+ppath() { if command -v cygpath >/dev/null 2>&1; then cygpath -u "$1"; else echo "$1"; fi; }
+
+SCRIPT_SRC="${BASH_SOURCE[0]:-$0}"
+SCRIPT_DIR="$(cd "$(dirname "$SCRIPT_SRC")" && pwd)"
+ROOT="$(ppath "$SCRIPT_DIR")"
+[[ "$ROOT" == /* ]] || ROOT="$SCRIPT_DIR"
+
+USERPROFILE_POSIX="${LED_USERPROFILE:-$(ppath "${USERPROFILE:-$HOME}")}"
+if [[ -n "${LED_OBS_APPDATA:-}" ]]; then
+  OBS_APPDATA="$(ppath "$LED_OBS_APPDATA")"
+elif [[ -n "${APPDATA:-}" ]]; then
+  OBS_APPDATA="$(ppath "$APPDATA")/obs-studio"
+else
+  OBS_APPDATA="$USERPROFILE_POSIX/AppData/Roaming/obs-studio"
+fi
+LOCALAPPDATA_POSIX="$(ppath "${LOCALAPPDATA:-$USERPROFILE_POSIX/AppData/Local}")"
+DESKTOP="${LED_DESKTOP:-$USERPROFILE_POSIX/Desktop}"
+PAYLOAD="$LOCALAPPDATA_POSIX/LEDWall"
+BACKUPS="$USERPROFILE_POSIX/led-obs-backups"
+
+OBS_BASIC="$OBS_APPDATA/basic"
+PROFILE_NAME="LED_Wall_2304x512"
+COLL_NAME="LED_18x2_2304x512_RGB_v3_Master"
+PROFILE_DIR="$OBS_BASIC/profiles/$PROFILE_NAME"
+COLL_FILE="$OBS_BASIC/scenes/$COLL_NAME.json"
+VERSION_FILE="$ROOT/VERSION"
+CURRENT_VERSION="unknown"
+[[ -f "$VERSION_FILE" ]] && CURRENT_VERSION="$(tr -d ' \r\n' < "$VERSION_FILE")"
+
+TIMING_PAIR="1152:256:60,2304:512:60"
+CHOSEN_TIMING="2304x512@60"
+SCALE_NOTE="SCALE OFF"
+GRID_LABEL="18x2"
+
+# ---------- small helpers ----------
+say() { printf '%s\n' "$*"; }
+run() {
+  if [[ $DRYRUN -eq 1 ]]; then say "DRY-RUN: $*"; else "$@"; fi
+}
+is_tty() { [[ -t 0 ]]; }
+linger() { # pause briefly so a double-clicked window can be read; errors linger longer
+  if is_tty; then read -r -t "${1:-5}" -p "" || true; fi
+}
+die() {
+  say ""
+  say "ERROR: $*"
+  linger 30
+  exit 1
+}
+ask_yn() { # ask_yn "Question" "default(y/n)" -> 0 yes, 1 no
+  local q="$1" def="${2:-n}" ans=""
+  read -r -p "$q [$def] " ans || ans=""
+  ans="$(printf '%s' "$ans" | tr '[:upper:]' '[:lower:]')"
+  [[ -z "$ans" ]] && ans="$def"
+  [[ "$ans" == y || "$ans" == yes ]]
+}
+installed() { [[ -d "$PROFILE_DIR" || -f "$COLL_FILE" ]]; }
+obs_running() {
+  [[ "${LED_ASSUME_OBS_CLOSED:-0}" == "1" ]] && return 1
+  command -v tasklist.exe >/dev/null 2>&1 && tasklist.exe 2>/dev/null | grep -qi 'obs64\.exe'
+}
+
+check_obs_closed() {
+  while obs_running; do
+    say "OBS Studio is running. Close OBS (File > Exit), then press Enter to continue (type exit to cancel)."
+    local ans=""
+    read -r ans || ans="exit"
+    [[ "$ans" == "exit" ]] && die "Cancelled: OBS still running."
+  done
+}
+
+compat_check() {
+  say "== Compatibility check =="
+  local u; u="$(uname -s 2>/dev/null || echo unknown)"
+  case "$u" in
+    MINGW*|MSYS*|CYGWIN*) : ;;
+    Linux*) say "Note: running under WSL/Linux — Git Bash is recommended for EDID steps." ;;
+    *) say "Note: unexpected shell '$u'." ;;
+  esac
+  if [[ -f "/c/Program Files/obs-studio/bin/64bit/obs64.exe" ]]; then
+    say "OBS Studio: found."
+  else
+    say "OBS Studio: NOT found in C:\\Program Files\\obs-studio."
+    if ask_yn "Install OBS Studio now via winget (free, official)?" y; then
+      if command -v winget.exe >/dev/null 2>&1; then
+        run winget.exe install --id OBSProject.OBSStudio -e --accept-package-agreements --accept-source-agreements
+      else
+        say "winget not available — install OBS from https://obsproject.com, then re-run setup."
+      fi
+    else
+      say "Continuing without OBS; install it before first use."
+    fi
+  fi
+  local nova_count=""
+  if command -v powershell.exe >/dev/null 2>&1; then
+    nova_count="$(powershell.exe -NoProfile -Command \
+      "(Get-ChildItem 'HKLM:\SYSTEM\CurrentControlSet\Enum\DISPLAY' -ErrorAction SilentlyContinue | Where-Object { \$_.PSChildName -like '*NOVE45E*' }).Count" 2>/dev/null | tr -d ' \r')"
+  fi
+  if [[ "$nova_count" == "0" || -z "$nova_count" ]]; then
+    say "NovaStar HDMI display: not detected yet. Check the HDMI cable into the"
+    say "NovaStar input and that it is powered on. (EDID step will be skipped if still missing.)"
+  else
+    say "NovaStar HDMI display: detected."
+  fi
+  check_obs_closed
+}
+
+grid_prompt() {
+  say ""
+  say "Wall layout? (The script cannot read the physical cabinets over HDMI,"
+  say "so tell it what NovaLCT is configured with.)"
+  say "  1  18x2 full wall   -> HDMI 2304x512@60, NovaStar SCALE OFF   [default]"
+  say "  2  9x1 test wall    -> HDMI 2304x512@60 input, NovaStar SCALE ON"
+  say "  3  Custom          -> cabinets wide x tall (EDID timing generated)"
+  local ans=""
+  read -r -p "Choose [1] " ans || ans=""
+  case "${ans:-1}" in
+    2)
+      GRID_LABEL="9x1"; CHOSEN_TIMING="2304x512@60"; SCALE_NOTE="SCALE ON"
+      ;;
+    3)
+      local w="" h=""
+      read -r -p "Cabinets wide: " w || w=""
+      read -r -p "Cabinets tall: " h || h=""
+      w="${w:-18}"; h="${h:-2}"
+      local tw=$(( w * 128 )) th=$(( h * 256 ))
+      GRID_LABEL="${w}x${h}"; CHOSEN_TIMING="${tw}x${th}@60"; SCALE_NOTE="SCALE OFF"
+      TIMING_PAIR="${tw}:${th}:60,2304:512:60"
+      say "Note: shipped scene collection is built for 2304x512; a custom grid"
+      say "gets the correct HDMI timing but zone geometry may need adjustment."
+      ;;
+    *)
+      GRID_LABEL="18x2"; CHOSEN_TIMING="2304x512@60"; SCALE_NOTE="SCALE OFF"
+      ;;
+  esac
+  if ! ask_yn "In NovaLCT, is the stored layout ${GRID_LABEL}? (Required for a correct picture)" y; then
+    die "Layout mismatch. Fix the stored layout in NovaLCT (Devices > Configure...), then re-run setup."
+  fi
+}
+
+backup_current() {
+  installed || return 0
+  local ts dest
+  ts="$(date +%Y%m%d_%H%M%S)"
+  dest="$BACKUPS/$ts"
+  say "Backup -> $dest"
+  run mkdir -p "$dest"
+  [[ -d "$PROFILE_DIR" ]] && run cp -r "$PROFILE_DIR" "$dest/profile_$PROFILE_NAME"
+  [[ -f "$COLL_FILE" ]] && run cp "$COLL_FILE" "$dest/"
+  [[ -f "$COLL_FILE.bak" ]] && run cp "$COLL_FILE.bak" "$dest/"
+}
+
+reset_user_ini() {
+  local user_ini="$OBS_APPDATA/user.ini"
+  [[ -f "$user_ini" ]] || return 0
+  local fb_profile="Untitled" fb_coll="Untitled" d f
+  for d in "$OBS_BASIC/profiles"/*/; do
+    [[ -d "$d" ]] || continue
+    local n; n="$(basename "$d")"
+    [[ "$n" != "$PROFILE_NAME" ]] && { fb_profile="$n"; break; }
+  done
+  for f in "$OBS_BASIC/scenes"/*.json; do
+    [[ -f "$f" ]] || continue
+    local b; b="$(basename "$f" .json)"
+    [[ "$b" != "$COLL_NAME" ]] && { fb_coll="$b"; break; }
+  done
+  if grep -qE "^(Profile|SceneCollection)=($PROFILE_NAME|$COLL_NAME)" "$user_ini" 2>/dev/null; then
+    say "Resetting OBS defaults in user.ini -> Profile=$fb_profile SceneCollection=$fb_coll"
+    if [[ $DRYRUN -eq 1 ]]; then
+      say "DRY-RUN: sed user.ini defaults"
+    else
+      local tmp="$user_ini.ledtmp"
+      sed -E \
+        -e "s/^Profile=$PROFILE_NAME\$/Profile=$fb_profile/" \
+        -e "s/^ProfileDir=$PROFILE_NAME\$/ProfileDir=$fb_profile/" \
+        -e "s/^SceneCollection=$COLL_NAME\$/SceneCollection=$fb_coll/" \
+        -e "s/^SceneCollectionFile=$COLL_NAME\\.json\$/SceneCollectionFile=$fb_coll.json/" \
+        "$user_ini" > "$tmp" && mv "$tmp" "$user_ini"
+    fi
+  fi
+}
+
+remove_install() {
+  say "Removing profile, collection and desktop buttons..."
+  [[ -d "$PROFILE_DIR" ]] && run rm -rf "$PROFILE_DIR"
+  run rm -f "$COLL_FILE" "$COLL_FILE.bak"
+  reset_user_ini
+  local l
+  for l in "LED Wall Update" "LED Wall Reset - Install" "LED Wall Uninstall"; do
+    run rm -f "$DESKTOP/$l.lnk"
+  done
+}
+
+install_profile_collection() {
+  say "Installing profile + scene collection..."
+  run mkdir -p "$PROFILE_DIR" "$OBS_BASIC/scenes"
+  # Seed other profile files (audio, hotkey defaults) from an existing profile.
+  local d
+  for d in "$OBS_BASIC/profiles"/*/; do
+    [[ -d "$d" ]] || continue
+    [[ "$(basename "$d")" == "$PROFILE_NAME" ]] && continue
+    say "Seeding profile files from $(basename "$d")"
+    local f
+    for f in "$d"*; do
+      [[ -f "$f" ]] || continue
+      [[ "$(basename "$f")" == *.bak ]] && continue
+      run cp "$f" "$PROFILE_DIR/"
+    done
+    break
+  done
+  local tmpl="$ROOT/obs/profile_LED_Wall_2304x512_basic.ini"
+  [[ -f "$tmpl" ]] || die "Profile template missing: $tmpl"
+  run cp "$tmpl" "$PROFILE_DIR/basic.ini"
+
+  local src="$ROOT/obs/LED_18x2_2304x512_RGB_v3_fixed.json"
+  [[ -f "$src" ]] || die "Scene collection template missing: $src"
+  # Rewrite test-media paths to this machine's repo path. The manifest mixes
+  # forward-slash (C:/Users/Public/...) and backslash-escaped (C:\\Users\\...)
+  # spellings; rewrite both, preserving each spelling.
+  local win_root fwd_root bk_root
+  win_root="$(wpath "$ROOT")"
+  fwd_root="${win_root//\\//}"
+  bk_root="${fwd_root//\//\\\\}"
+  local tmp; tmp="$(mktemp)"
+  if command -v perl >/dev/null 2>&1; then
+    OLD1='C:/Users/Public/led-l2-protocols/obs/test_media/' NEW1="${fwd_root}/obs/test_media/" \
+    OLD2='C:\\Users\\Public\\led-l2-protocols\\obs\\test_media\\' NEW2="${bk_root}\\obs\\test_media\\" \
+      perl -pe 'BEGIN{$o1=$ENV{OLD1}; $n1=$ENV{NEW1}; $o2=$ENV{OLD2}; $n2=$ENV{NEW2}} s/\Q$o1\E/$n1/g; s/\Q$o2\E/$n2/g' "$src" > "$tmp" \
+      || die "Path rewrite failed (perl)."
+  else
+    local esc_fwd="${fwd_root//&/\\&}" esc_bk="${bk_root//&/\\&}"
+    sed -e "s|C:/Users/Public/led-l2-protocols/obs/test_media/|${esc_fwd}/obs/test_media/|g" \
+        -e "s|C:\\\\Users\\\\Public\\\\led-l2-protocols\\\\obs\\\\test_media\\\\|${esc_bk}\\\\obs\\\\test_media\\\\|g" \
+        "$src" > "$tmp" || die "Path rewrite failed (sed)."
+  fi
+  if [[ $DRYRUN -eq 1 ]]; then
+    say "DRY-RUN: install rewritten manifest -> $COLL_FILE ($(wc -c < "$tmp" | tr -d ' ') bytes)"
+    grep -c "test_media" "$tmp" >/dev/null && say "DRY-RUN: rewritten manifest mentions test_media (path check in temp install)."
+  else
+    cp "$tmp" "$COLL_FILE" || die "Could not write $COLL_FILE"
+  fi
+  run rm -f "$tmp"
+  say "Installed: $PROFILE_DIR"
+  say "Installed: $COLL_FILE"
+}
+
+ensure_bun() {
+  command -v bun >/dev/null 2>&1 && return 0
+  [[ -x "$USERPROFILE_POSIX/.bun/bin/bun.exe" ]] && return 0
+  [[ -f "$ROOT/tools/bun.exe" || -f "$PAYLOAD/tools/bun.exe" ]] && return 0
+  say "Bun (needed once to generate EDID timings) not found."
+  ask_yn "Download Bun (~40 MB, official GitHub release) into $PAYLOAD/tools?" y || return 1
+  run mkdir -p "$PAYLOAD/tools"
+  local zip="$PAYLOAD/tools/bun.zip"
+  if [[ $DRYRUN -eq 1 ]]; then say "DRY-RUN: curl bun zip"; return 0; fi
+  curl.exe -L --fail -o "$(wpath "$zip")" \
+      "https://github.com/oven-sh/bun/releases/latest/download/bun-windows-x64.zip" \
+    || curl -L --fail -o "$zip" \
+      "https://github.com/oven-sh/bun/releases/latest/download/bun-windows-x64.zip" \
+    || { say "Bun download failed (no internet?). EDID step skipped."; return 1; }
+  unzip -o -q "$zip" -d "$PAYLOAD/tools" 2>/dev/null || tar -xf "$zip" -C "$PAYLOAD/tools"
+  say "Bun ready."
+}
+
+edid_step() {
+  local pair="$1"
+  say ""
+  say "EDID timings: NovaStar HDMI will additionally offer $pair."
+  say "Approving the admin prompt restarts the display driver (screen flickers)."
+  ensure_bun || { say "Skipping EDID step."; return 1; }
+  local apply="$ROOT/obs/tools/apply_edid_timings.ps1"
+  [[ -f "$apply" ]] || { say "EDID helper missing: $apply — skipping."; return 1; }
+  if [[ $DRYRUN -eq 1 ]]; then
+    say "DRY-RUN: elevated powershell apply_edid_timings.ps1 -Timings $pair -NoPause"
+    return 0
+  fi
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$(wpath "$apply")" \
+    -Timings "$pair" -NoPause || true
+  sleep 2
+  if ask_yn "Is $CHOSEN_TIMING now offered in Windows Display Settings?" y; then
+    say "EDID timing verified by operator."
+  else
+    say "Timing not offered yet: check HDMI cable/NovaStar input, or reboot once and check again."
+    say "Setup continues; the timing can be selected after a reboot."
+  fi
+}
+
+create_shortcuts() {
+  [[ "${LED_SKIP_SHORTCUTS:-0}" == "1" ]] && { say "Shortcuts skipped (LED_SKIP_SHORTCUTS=1)."; return 0; }
+  say "Creating desktop buttons (Update / Reset-Install / Uninstall)..."
+  run mkdir -p "$PAYLOAD"
+  local shim="$PAYLOAD/led-wall.cmd" rootw
+  rootw="$(wpath "$ROOT")"
+  if [[ $DRYRUN -eq 1 ]]; then
+    say "DRY-RUN: write shim $shim and 3 Desktop shortcuts"
+    return 0
+  fi
+  cat > "$shim" <<EOF
+@echo off
+rem LED Wall launcher - created by led-wall-setup. Safe to delete with Uninstall.
+set "ROOTW=$rootw"
+set "BASH="
+if exist "%ROOTW%\\mingit\\bin\\bash.exe" set "BASH=%ROOTW%\\mingit\\bin\\bash.exe"
+if not defined BASH if exist "C:\\Program Files\\Git\\bin\\bash.exe" set "BASH=C:\\Program Files\\Git\\bin\\bash.exe"
+if not defined BASH if exist "%LOCALAPPDATA%\\Programs\\Git\\bin\\bash.exe" set "BASH=%LOCALAPPDATA%\\Programs\\Git\\bin\\bash.exe"
+if not defined BASH (echo Git Bash not found. Install Git for Windows or use the release zip with bundled MinGit. & pause & exit /b 1)
+"%BASH%" "%ROOTW%\\led-wall-setup" %*
+if errorlevel 1 pause
+EOF
+  local ps="$PAYLOAD/make_shortcuts.ps1"
+  cat > "$ps" <<'EOF'
+param([string]$Shim, [string]$Desktop)
+$ws = New-Object -ComObject WScript.Shell
+$items = @(
+  @{ Name = "LED Wall Update"; Args = "--update"; Desc = "LED Wall: update to latest release" },
+  @{ Name = "LED Wall Reset - Install"; Args = "--fresh"; Desc = "LED Wall: reset to scratch and reinstall" },
+  @{ Name = "LED Wall Uninstall"; Args = "--uninstall"; Desc = "LED Wall: remove profile, scenes and buttons" }
+)
+foreach ($i in $items) {
+  $lnk = $ws.CreateShortcut((Join-Path $Desktop ($i.Name + ".lnk")))
+  $lnk.TargetPath = $Shim
+  $lnk.Arguments = $i.Args
+  $lnk.WorkingDirectory = Split-Path $Shim -Parent
+  $lnk.Description = $i.Desc
+  $lnk.Save()
+}
+EOF
+  powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$(wpath "$ps")" \
+    -Shim "$(wpath "$shim")" -Desktop "$(wpath "$DESKTOP")" \
+    || say "Warning: could not create desktop shortcuts (non-fatal)."
+}
+
+fresh_install() {
+  local with_edid="${1:-0}"
+  say "== LED Wall fresh install (reset to scratch) =="
+  say "This erases custom scenes/sources in the LED collection (a backup is saved first)."
+  if [[ $DRYRUN -ne 1 ]]; then
+    local confirm=""
+    read -r -p "Type RESET to continue: " confirm || confirm=""
+    [[ "$confirm" == "RESET" ]] || die "Cancelled."
+  fi
+  compat_check
+  grid_prompt
+  if [[ "$with_edid" == "1" ]] || ask_yn "Also install HDMI EDID timings (recommended for the NovaStar)?" n; then
+    edid_step "$TIMING_PAIR"
+  fi
+  backup_current
+  remove_install
+  install_profile_collection
+  create_shortcuts
+  say ""
+  say "Setup complete (wall: $GRID_LABEL, timing $CHOSEN_TIMING, NovaStar $SCALE_NOTE)."
+  say "Now in OBS:"
+  say "  1. Profile -> $PROFILE_NAME"
+  say "  2. Scene Collection -> $COLL_NAME"
+  say "  3. Camera source -> Properties -> pick your capture device"
+  say "  4. Scripture source -> Properties -> paste your FreeShow web output URL"
+  say "  5. Small Wall Test scene -> Fullscreen Projector -> HDMI screen at $CHOSEN_TIMING"
+  say "  6. In NovaLCT confirm stored layout = $GRID_LABEL and $SCALE_NOTE."
+  linger 5
+}
+
+uninstall() {
+  say "== LED Wall uninstall =="
+  installed || say "No LED profile/collection found — checking shortcuts/EDID only."
+  ask_yn "Remove the LED profile, scene collection and desktop buttons?" y || die "Cancelled."
+  backup_current
+  if ask_yn "Also remove the HDMI EDID timings (recommended if retiring this wall)?" n; then
+    local reset="$ROOT/obs/tools/reset_edid_override.ps1"
+    if [[ -f "$reset" && $DRYRUN -ne 1 ]]; then
+      powershell.exe -NoProfile -ExecutionPolicy Bypass -File "$(wpath "$reset")" -NoPause || true
+    else
+      say "DRY-RUN/skip: elevated reset_edid_override.ps1 -NoPause"
+    fi
+  fi
+  remove_install
+  say "Uninstall done. OBS defaults were reset if they pointed at the LED setup."
+  say "Repo/payload files were NOT deleted (remove $PAYLOAD manually if desired)."
+  linger 5
+}
+
+update_flow() {
+  say "== LED Wall update (current version: $CURRENT_VERSION) =="
+  if [[ $DRYRUN -eq 1 ]]; then
+    say "DRY-RUN: would check $LED_REPO latest release, download + extract payload, back up OBS config, exec --fresh"
+    return 0
+  fi
+  local tag=""
+  if command -v curl.exe >/dev/null 2>&1; then
+    tag="$(curl.exe -fsSL "https://api.github.com/repos/$LED_REPO/releases/latest" | tr -d '\r' | sed -n 's/.*"tag_name": *"\([^"]*\)".*/\1/p' | head -1)"
+  else
+    tag="$(curl -fsSL "https://api.github.com/repos/$LED_REPO/releases/latest" | tr -d '\r' | sed -n 's/.*"tag_name": *"\([^"]*\)".*/\1/p' | head -1)"
+  fi
+  [[ -n "$tag" ]] || die "Could not reach GitHub releases for $LED_REPO (internet required for update)."
+  local latest="${tag#v}"
+  if [[ "$latest" == "$CURRENT_VERSION" ]]; then
+    say "Already up to date ($CURRENT_VERSION)."
+    linger 5
+    return 0
+  fi
+  say "Latest release: $tag (you have $CURRENT_VERSION). Downloading..."
+  run mkdir -p "$PAYLOAD"
+  local zip="$PAYLOAD/update-$tag.zip" stage
+  stage="$(mktemp -d)"
+  if [[ $DRYRUN -eq 1 ]]; then
+    say "DRY-RUN: curl release zip, extract to $PAYLOAD, backup, exec fresh install"
+    return 0
+  fi
+  curl.exe -L --fail -o "$(wpath "$zip")" \
+      "https://github.com/$LED_REPO/releases/download/$tag/led-wall-release.zip" \
+    || curl -L --fail -o "$zip" \
+      "https://github.com/$LED_REPO/releases/download/$tag/led-wall-release.zip" \
+    || die "Release zip download failed."
+  tar -xf "$zip" -C "$stage" || die "Release zip extraction failed."
+  # Copy everything except the running script first, the script last (self-replace safety).
+  local f
+  for f in "$stage"/* "$stage"/.[!.]*; do
+    [[ -e "$f" ]] || continue
+    [[ "$(basename "$f")" == "led-wall-setup" ]] && continue
+    cp -r "$f" "$PAYLOAD/" || die "Payload update failed at $f"
+  done
+  cp "$stage/led-wall-setup" "$PAYLOAD/led-wall-setup" || die "Payload script update failed."
+  touch "$PAYLOAD/.ledwall-payload"
+  say "Updated payload to $tag. Backing up and reinstalling..."
+  exec bash "$PAYLOAD/led-wall-setup" --fresh ${DRYRUN:+--dry-run}
+}
+
+main_menu() {
+  say "LED WALL SETUP  (version $CURRENT_VERSION)"
+  check_obs_closed
+  if installed; then
+    say "  1  Update to latest release"
+    say "  2  Reset / Install again (scratch)"
+    say "  3  Uninstall"
+    say "  4  Exit"
+    local ans=""
+    read -r -p "Choose [1] " ans || ans=""
+    case "${ans:-1}" in
+      1) update_flow ;;
+      2) fresh_install 0 ;;
+      3) uninstall ;;
+      *) say "Bye." ;;
+    esac
+  else
+    say "  1  Install"
+    say "  2  Install + HDMI timings (EDID)"
+    say "  3  Exit"
+    local ans=""
+    read -r -p "Choose [1] " ans || ans=""
+    case "${ans:-1}" in
+      1) fresh_install 0 ;;
+      2) fresh_install 1 ;;
+      *) say "Bye." ;;
+    esac
+  fi
+}
+
+case "$ACTION" in
+  --fresh) fresh_install 0 ;;
+  --uninstall) uninstall ;;
+  --update) update_flow ;;
+  *) main_menu ;;
+esac
