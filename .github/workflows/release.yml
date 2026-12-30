@@ -1,7 +1,7 @@
 name: Release
 
 # Push a tag like v1.0.0 (or run manually) -> builds led-wall-release.zip
-# (setup script + templates + bundled MinGit) and publishes a GitHub Release.
+# (setup script + templates + bundled PortableGit bash) and publishes a GitHub Release.
 # install.cmd on fresh laptops downloads exactly this asset.
 
 on:

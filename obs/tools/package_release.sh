@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Build dist/led-wall-release.zip for a GitHub Release:
 #   install.cmd + led-wall-setup (extensionless) + obs templates/tools/test media
-#   + MinGit bash (downloaded unless --no-mingit) + VERSION
+#   + PortableGit bash (downloaded unless --no-mingit) + VERSION
 # Run from Git Bash after tagging:  bash obs/tools/package_release.sh [version] [--no-mingit]
 set -eu
 cd "$(dirname "$0")/../.."
@@ -11,7 +11,7 @@ if [[ "${1:-}" == --no-mingit || "${2:-}" == --no-mingit ]]; then SKIP_MINGIT=1;
 
 STAGE="$ROOT/release-staging/led-wall-release"
 rm -rf "$ROOT/release-staging"
-rm -f "$ROOT/dist/led-wall-release.zip"  # keep cached MinGit.zip in dist/
+rm -f "$ROOT/dist/led-wall-release.zip"  # keep cached PortableGit.7z in dist/
 mkdir -p "$STAGE/obs/tools" "$STAGE/obs/test_media" "$ROOT/dist"
 
 cp install.cmd led-wall-setup VERSION "$STAGE/"
@@ -37,24 +37,27 @@ for f in obs/test_media/*.mp4 obs/test_media/*.png obs/test_media/*.jpg; do
 done
 
 if [[ $SKIP_MINGIT -eq 0 ]]; then
-  if [[ ! -f "$ROOT/dist/MinGit.zip" ]]; then
-    echo "Resolving latest MinGit release..."
+  # PortableGit (full distribution incl. bin\bash.exe). MinGit has NO bash.
+  # Distributed as .7z; System32 bsdtar can read 7z.
+  if [[ ! -f "$ROOT/dist/PortableGit.7z" ]]; then
+    echo "Resolving latest PortableGit release..."
     api="$(curl -fsSL https://api.github.com/repos/git-for-windows/git/releases/latest)"
-    url="$(printf '%s' "$api" | tr ',' '\n' | sed -n 's/.*"browser_download_url": *"\([^"]*MinGit[^"]*64-bit\.zip\)".*/\1/p' | head -1)"
-    [[ -n "$url" ]] || { echo "Could not resolve MinGit URL; rebuild with --no-mingit" >&2; exit 1; }
+    url="$(printf '%s' "$api" | tr ',' '\n' | sed -n 's/.*"browser_download_url": *"\([^"]*PortableGit[^"]*64-bit\.7z\)".*/\1/p' | head -1)"
+    [[ -n "$url" ]] || { echo "Could not resolve PortableGit URL; rebuild with --no-mingit" >&2; exit 1; }
     echo "Downloading $url"
-    curl -L --fail -o "$ROOT/dist/MinGit.zip" "$url"
+    curl -L --fail -o "$ROOT/dist/PortableGit.7z" "$url"
   fi
-  mkdir -p "$STAGE/mingit"
-  # bsdtar at System32 reads zip archives; Git Bash's own GNU tar.exe does not.
+  mkdir -p "$STAGE/portablegit"
+  # bsdtar at System32 reads zip AND 7z; Git Bash's own GNU tar.exe does not.
   if [[ -x "/c/Windows/System32/tar.exe" ]]; then
-    /c/Windows/System32/tar.exe -xf "$(cygpath -w "$ROOT/dist/MinGit.zip")" -C "$(cygpath -w "$STAGE/mingit")"
-  elif command -v unzip >/dev/null 2>&1; then
-    unzip -o -q "$ROOT/dist/MinGit.zip" -d "$STAGE/mingit"
+    /c/Windows/System32/tar.exe -xf "$(cygpath -w "$ROOT/dist/PortableGit.7z")" -C "$(cygpath -w "$STAGE/portablegit")"
+  elif command -v 7z >/dev/null 2>&1; then
+    7z x -y -o"$STAGE/portablegit" "$ROOT/dist/PortableGit.7z"
   else
-    tar -xf "$ROOT/dist/MinGit.zip" -C "$STAGE/mingit"
+    echo "Need System32 tar.exe or 7z to extract PortableGit.7z" >&2; exit 1
   fi
-  echo "MinGit bundled."
+  [[ -f "$STAGE/portablegit/bin/bash.exe" ]] || { echo "PortableGit layout unexpected: bin/bash.exe missing" >&2; exit 1; }
+  echo "PortableGit bundled."
 fi
 
 echo "Zipping..."

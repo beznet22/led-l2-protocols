@@ -11,7 +11,9 @@ set "PAYLOAD=%LOCALAPPDATA%\LEDWall"
 set "HERE=%~dp0"
 
 rem --- find bash: bundled next to this file first ---
-if exist "%HERE%mingit\bin\bash.exe" set "BASH=%HERE%mingit\bin\bash.exe"
+if exist "%HERE%portablegit\bin\bash.exe" set "BASH=%HERE%portablegit\bin\bash.exe"
+if not defined BASH if exist "%HERE%mingit\bin\bash.exe" set "BASH=%HERE%mingit\bin\bash.exe"
+if not defined BASH if exist "%PAYLOAD%\portablegit\bin\bash.exe" set "BASH=%PAYLOAD%\portablegit\bin\bash.exe"
 if not defined BASH if exist "%PAYLOAD%\mingit\bin\bash.exe" set "BASH=%PAYLOAD%\mingit\bin\bash.exe"
 if not defined BASH if exist "C:\Program Files\Git\bin\bash.exe" set "BASH=C:\Program Files\Git\bin\bash.exe"
 if not defined BASH if exist "%LOCALAPPDATA%\Programs\Git\bin\bash.exe" set "BASH=%LOCALAPPDATA%\Programs\Git\bin\bash.exe"
@@ -38,7 +40,8 @@ if not defined TAG goto :download_fail
 curl.exe -L --fail -o "%ZIP%" "%ZIP_URL%/%TAG%/led-wall-release.zip" || goto :download_fail
 tar -xf "%ZIP%" -C "%PAYLOAD%" || goto :download_fail
 echo Extracted release %TAG% to %PAYLOAD%
-if exist "%PAYLOAD%\mingit\bin\bash.exe" set "BASH=%PAYLOAD%\mingit\bin\bash.exe"
+if exist "%PAYLOAD%\portablegit\bin\bash.exe" set "BASH=%PAYLOAD%\portablegit\bin\bash.exe"
+if not defined BASH if exist "%PAYLOAD%\mingit\bin\bash.exe" set "BASH=%PAYLOAD%\mingit\bin\bash.exe"
 if not defined BASH if exist "C:\Program Files\Git\bin\bash.exe" set "BASH=C:\Program Files\Git\bin\bash.exe"
 if not defined BASH if exist "%LOCALAPPDATA%\Programs\Git\bin\bash.exe" set "BASH=%LOCALAPPDATA%\Programs\Git\bin\bash.exe"
 
