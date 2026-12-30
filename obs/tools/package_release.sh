@@ -48,13 +48,18 @@ if [[ $SKIP_MINGIT -eq 0 ]]; then
     curl -L --fail -o "$ROOT/dist/PortableGit.7z.exe" "$url"
   fi
   mkdir -p "$STAGE/portablegit"
-  # bsdtar at System32 reads zip AND 7z (incl. the .7z.exe SFX); Git Bash's GNU tar does not.
-  if [[ -x "/c/Windows/System32/tar.exe" ]]; then
-    /c/Windows/System32/tar.exe -xf "$(cygpath -w "$ROOT/dist/PortableGit.7z.exe")" -C "$(cygpath -w "$STAGE/portablegit")"
-  elif command -v 7z >/dev/null 2>&1; then
-    7z x -y -o"$STAGE/portablegit" "$ROOT/dist/PortableGit.7z.exe"
-  else
-    echo "Need System32 tar.exe or 7z to extract PortableGit.7z" >&2; exit 1
+  # Extract via the .7z.exe SFX itself: bsdtar lists it but fails on some LZMA streams.
+  if ! "$ROOT/dist/PortableGit.7z.exe" -o"$(cygpath -w "$STAGE/portablegit")" -y >/dev/null 2>&1; then
+    echo "SFX self-extract failed, trying bsdtar fallback..." >&2
+    if [[ -x "/c/Windows/System32/tar.exe" ]]; then
+      /c/Windows/System32/tar.exe -xf "$(cygpath -w "$ROOT/dist/PortableGit.7z.exe")" -C "$(cygpath -w "$STAGE/portablegit")" \
+        || { echo "PortableGit extraction failed" >&2; exit 1; }
+    elif command -v 7z >/dev/null 2>&1; then
+      7z x -y -o"$STAGE/portablegit" "$ROOT/dist/PortableGit.7z.exe" \
+        || { echo "PortableGit extraction failed" >&2; exit 1; }
+    else
+      echo "PortableGit extraction failed and no fallback available" >&2; exit 1
+    fi
   fi
   [[ -f "$STAGE/portablegit/bin/bash.exe" ]] || { echo "PortableGit layout unexpected: bin/bash.exe missing" >&2; exit 1; }
   echo "PortableGit bundled."
