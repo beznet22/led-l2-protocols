@@ -284,7 +284,13 @@ ensure_bun() {
     || curl -L --fail -o "$zip" \
       "https://github.com/oven-sh/bun/releases/latest/download/bun-windows-x64.zip" \
     || { say "Bun download failed (no internet?). EDID step skipped."; return 1; }
-  unzip -o -q "$zip" -d "$PAYLOAD/tools" 2>/dev/null || tar -xf "$zip" -C "$PAYLOAD/tools"
+  if command -v tar.exe >/dev/null 2>&1; then
+    tar.exe -xf "$(wpath "$zip")" -C "$(wpath "$PAYLOAD/tools")"
+  elif command -v unzip >/dev/null 2>&1; then
+    unzip -o -q "$zip" -d "$PAYLOAD/tools"
+  else
+    tar -xf "$zip" -C "$PAYLOAD/tools"
+  fi
   say "Bun ready."
 }
 
@@ -437,7 +443,13 @@ update_flow() {
     || curl -L --fail -o "$zip" \
       "https://github.com/$LED_REPO/releases/download/$tag/led-wall-release.zip" \
     || die "Release zip download failed."
-  tar -xf "$zip" -C "$stage" || die "Release zip extraction failed."
+  if command -v tar.exe >/dev/null 2>&1; then # bsdtar reads zip; GNU tar in Git Bash does not
+    tar.exe -xf "$(wpath "$zip")" -C "$(wpath "$stage")" || die "Release zip extraction failed."
+  elif command -v unzip >/dev/null 2>&1; then
+    unzip -o -q "$zip" -d "$stage" || die "Release zip extraction failed."
+  else
+    tar -xf "$zip" -C "$stage" || die "Release zip extraction failed."
+  fi
   # Copy everything except the running script first, the script last (self-replace safety).
   local f
   for f in "$stage"/* "$stage"/.[!.]*; do

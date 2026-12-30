@@ -33,7 +33,14 @@ if [[ $SKIP_MINGIT -eq 0 ]]; then
     curl -L --fail -o "$ROOT/dist/MinGit.zip" "$url"
   fi
   mkdir -p "$STAGE/mingit"
-  tar -xf "$ROOT/dist/MinGit.zip" -C "$STAGE/mingit"
+  # bsdtar (tar.exe) reads zip archives; Git Bash's GNU tar does not.
+  if command -v tar.exe >/dev/null 2>&1; then
+    tar.exe -xf "$(cygpath -w "$ROOT/dist/MinGit.zip")" -C "$(cygpath -w "$STAGE/mingit")"
+  elif command -v unzip >/dev/null 2>&1; then
+    unzip -o -q "$ROOT/dist/MinGit.zip" -d "$STAGE/mingit"
+  else
+    tar -xf "$ROOT/dist/MinGit.zip" -C "$STAGE/mingit"
+  fi
   echo "MinGit bundled."
 fi
 
