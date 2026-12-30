@@ -7,3 +7,4 @@ led_edid_*.bin
 dist/
 release-staging/
 .playwright/
+*.exe

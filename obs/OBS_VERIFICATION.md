@@ -1,6 +1,6 @@
 # OBS Blueprint Verification & Fix Report (18×2 LED Wall)
 
-Baseline: `LED_18x2_OBS_Workflow_Blueprint-v3.md` + `LED_18x2_2304x512_RGB_v3.json` (unchanged).
+Baseline: `LED_18x2_OBS_Workflow_Blueprint-v3.md` + `manifests/legacy/LED_18x2_2304x512_RGB_v3.json` (unchanged).
 Corrected deliverable: **`LED_18x2_2304x512_RGB_v3_fixed.json`** (OBS 33-saved scene collection, hotkeys wired).
 Verified live on OBS Studio **33.0.3** via agentic-obs MCP (see below), 2026-12-30.
 
@@ -60,7 +60,7 @@ Re-screenshot: perfect red|green|blue thirds. Test sources removed afterwards.
 
 ## Fixes applied (in `*_fixed.json`)
 
-1. **Hotkeys wired** (`obs/fix_manifest.ts` stage-1 geometry + `obs/apply_hotkeys.ts` on the
+1. **Hotkeys wired** (`obs/tools/legacy/fix_manifest.ts` stage-1 geometry + `obs/tools/legacy/apply_hotkeys.ts` on the
    OBS-saved collection; a physical key fires every binding attached to it):
    - `OBSBasic.SelectScene`: F10 MAIN, F11 ALT_Wide, F12 ALT_Full.
    - Zone recipes: F1/F2/F3 Left (ATEM/EW/backdrop), F4/F5/F6 Center (ATEM/EW/branding),
